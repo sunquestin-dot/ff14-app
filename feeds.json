@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795971909670,
+ "updatedAt": 1795994251185,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,13 @@
   },
   {
    "src": "hikasen",
+   "title": "使うゲーム機を1台に絞りたいけど無理だよな",
+   "link": "https://ff14hikasensokuhou.com/e/29931",
+   "date": 1795989641000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】オンサルの北橋に行くのは悪手？中央が膠着している状況で北に向かう意味を巡って議論",
    "link": "https://ff14hikasensokuhou.com/e/29929",
    "date": 1795960848000,
@@ -468,11 +475,11 @@
    "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160914141219bed.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "ワイ、とうとうネトゲでもハブかれる",
-   "link": "https://ff14hikasensokuhou.com/e/29901",
-   "date": 1795584743000,
-   "img": "https://blog-imgs-162.fc2.com/f/f/1/ff14hikasensokuhou/20250826075923d35s.png"
+   "src": "yan",
+   "title": "【FF14】若葉詩人「IDのボス戦でずっとヘイト4位…回しが甘い？ヒラのせい？」→「ヘイトで火力は測れない」「90シンク木人で確かめてみて」",
+   "link": "https://yan-flash.com/articles/bard-beginner-enmity-rank-dungeon",
+   "date": 1795993229000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「このゲーム人に勧めるの難しすぎない？」→「そもそも普通のMMOを知ってる人どれくらい残ってる？」",
    "link": "https://yan-flash.com/articles/hard-to-recommend-ff14-and-who-still-knows-normal-mmo",
    "date": 1794715382000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「メレーの生存能力ってどんな序列？」侍は地天を見せるまでシカトされる・モンクは放置寄り",
-   "link": "https://yan-flash.com/articles/fl-melee-survivability-ranking-focus-priority",
-   "date": 1794708178000,
    "img": ""
   }
  ]
