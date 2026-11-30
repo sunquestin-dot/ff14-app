@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795994251185,
+ "updatedAt": 1796012744575,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -31,7 +31,7 @@
    "title": "オーケストラコンサート 海外公演決定！",
    "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/15947f18e00a0f6ea1aacc40108a63e2b3362e66",
    "date": 1795572000000,
-   "img": "https://img.finalfantasyxiv.com/t/15947f18e00a0f6ea1aacc40108a63e2b3362e66.png?1795571648"
+   "img": "https://img.finalfantasyxiv.com/t/15947f18e00a0f6ea1aacc40108a63e2b3362e66.png?1796003215"
   },
   {
    "src": "lodestone",
@@ -266,6 +266,20 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】フロントラインはDC統合後に試合環境が悪化した？",
+   "link": "https://ff14hikasensokuhou.com/e/29933",
+   "date": 1796011213000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】日本の闘獣練ランキング、ランクインすることすらきつすぎる･･･",
+   "link": "https://ff14hikasensokuhou.com/e/29932",
+   "date": 1796000438000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
+  },
+  {
+   "src": "hikasen",
    "title": "使うゲーム機を1台に絞りたいけど無理だよな",
    "link": "https://ff14hikasensokuhou.com/e/29931",
    "date": 1795989641000,
@@ -461,18 +475,11 @@
    "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/20170907212943158.png"
   },
   {
-   "src": "hikasen",
-   "title": "地球とかいうアプデないのに46億年サービスが続いてるゲームｗｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29903",
-   "date": 1795600811000,
-   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/character_earth_chikyu.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】どれだけ素晴らしいハウジングでもツーラーだと一気につまらなくなるって愚痴",
-   "link": "https://ff14hikasensokuhou.com/e/29902",
-   "date": 1795593631000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160914141219bed.jpg"
+   "src": "yan",
+   "title": "【FF14】「モンハンみたいに拡張ごとにリセットしたら盛り上がるんじゃ？」→「ミニオンやマウント集めが楽しみだから萎える」「レベル上げとマテリア集め直しだけでも十分ダルい」",
+   "link": "https://yan-flash.com/articles/expansion-season-reset-materia-grind",
+   "date": 1796007644000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「メンターで上手い人いるのか？」零式も絶も未クリアのバトルメンターが教える基礎はあてになる？",
    "link": "https://yan-flash.com/articles/are-there-skilled-mentors-raid-clear-required",
    "date": 1794808969000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「このゲーム人に勧めるの難しすぎない？」→「そもそも普通のMMOを知ってる人どれくらい残ってる？」",
-   "link": "https://yan-flash.com/articles/hard-to-recommend-ff14-and-who-still-knows-normal-mmo",
-   "date": 1794715382000,
    "img": ""
   }
  ]
