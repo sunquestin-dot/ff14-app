@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796012744575,
+ "updatedAt": 1796054341908,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,27 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】フロントラインで遠隔が微妙と言われる理由何？",
+   "link": "https://ff14hikasensokuhou.com/e/29936",
+   "date": 1796047254000,
+   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180506234609a12.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】ゼノスって実際そんなに嫌われていたの？",
+   "link": "https://ff14hikasensokuhou.com/e/29935",
+   "date": 1796036456000,
+   "img": "https://blog-imgs-139.fc2.com/f/f/1/ff14hikasensokuhou/20210206112503858.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】エヴォルヴモードはテストしなくても大丈夫なんだろうか",
+   "link": "https://ff14hikasensokuhou.com/e/29934",
+   "date": 1796026918000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425061838fdbs.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】フロントラインはDC統合後に試合環境が悪化した？",
    "link": "https://ff14hikasensokuhou.com/e/29933",
    "date": 1796011213000,
@@ -454,25 +475,25 @@
    "img": "https://blog-imgs-118.fc2.com/f/f/1/ff14hikasensokuhou/20180117155052aa4.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】もっとレアドロップや隠しボスが欲しい？100周に1回くらいの確率で特別な報酬を求める声も",
-   "link": "https://ff14hikasensokuhou.com/e/29906",
-   "date": 1795654859000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160723215402ce6.png"
+   "src": "yan",
+   "title": "【FF14】「絶アレキでアクティブ3%のヒラって、97%は散歩してるってこと？」→「過去絶はDPSチェックが存在しないと言われる」",
+   "link": "https://yan-flash.com/articles/tea-healer-active-3-percent",
+   "date": 1796036464000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】ネトゲで中身の性別を気にする必要ある？「男でも女でもどうでもいい」と冷静な意見",
-   "link": "https://ff14hikasensokuhou.com/e/29905",
-   "date": 1795644037000,
-   "img": "https://blog-imgs-202.fc2.com/f/f/1/ff14hikasensokuhou/20170506164201641.png"
+   "src": "yan",
+   "title": "【FF14】黄金「魅力的なら獣人でもなんでもいいよ」→「ヒロインがトカゲでも同じように感じるか？」「グナースも部族クエやると好感度跳ね上がる」",
+   "link": "https://yan-flash.com/articles/dawntrail-beast-tribe-heroine-visual-debate",
+   "date": 1796029259000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】メレーの方向指定って本当に必要？「なくてもいいけどヌルゲーになる」と賛否両論",
-   "link": "https://ff14hikasensokuhou.com/e/29904",
-   "date": 1795608002000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/20170907212943158.png"
+   "src": "yan",
+   "title": "【FF14】73歳のヒカセン・ぽこちぃーさんが絶アレキサンダーをクリア→「いくつになっても挑戦！」「うちの母ちゃん絶対無理ｗ」台湾からも祝福",
+   "link": "https://yan-flash.com/articles/73-year-old-hikasen-clears-tea",
+   "date": 1796018453000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -661,27 +682,6 @@
    "title": "【FF14】「零式や絶に来てる時点でライトではない？」ライトとヘビーの線引きはどこにある",
    "link": "https://yan-flash.com/articles/where-is-the-line-between-light-and-heavy-players",
    "date": 1794830586000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】タンクメインの初心者「サブジョブはDPSとヒーラーどっちがいい？」まとめは適正レベルでは死ぬ・アーマリーボーナスの正しい理解",
-   "link": "https://yan-flash.com/articles/beginner-tank-main-which-sub-job-and-armory-bonus",
-   "date": 1794823380000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「最前線から引いてるモンクをナ戦がやたら殴ってくる、そんなに怖い？」メテドラは起点潰しか遠隔へのトドメか",
-   "link": "https://yan-flash.com/articles/fl-monk-targeted-by-tanks-meteodrive-usage",
-   "date": 1794816176000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「メンターで上手い人いるのか？」零式も絶も未クリアのバトルメンターが教える基礎はあてになる？",
-   "link": "https://yan-flash.com/articles/are-there-skilled-mentors-raid-clear-required",
-   "date": 1794808969000,
    "img": ""
   }
  ]
