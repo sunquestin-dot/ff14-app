@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796054341908,
+ "updatedAt": 1796107218289,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -10,8 +10,8 @@
    "count": 15
   },
   "hikasen": {
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 403"
   },
   "yan": {
    "ok": true,
@@ -265,214 +265,18 @@
    "img": "https://i1.ytimg.com/vi/lXK6Kcdfeew/hqdefault.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインで遠隔が微妙と言われる理由何？",
-   "link": "https://ff14hikasensokuhou.com/e/29936",
-   "date": 1796047254000,
-   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180506234609a12.jpg"
+   "src": "yan",
+   "title": "【FF14】黄金「説明不足で意図が伝わらなかったって言い訳、意味分からん」→「言わなくていいことはベラベラ喋るのに」「何に繋がる描写だったのか分からないシーンが多すぎる」",
+   "link": "https://yan-flash.com/articles/dawntrail-story-lack-of-explanation",
+   "date": 1796094119000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】ゼノスって実際そんなに嫌われていたの？",
-   "link": "https://ff14hikasensokuhou.com/e/29935",
-   "date": 1796036456000,
-   "img": "https://blog-imgs-139.fc2.com/f/f/1/ff14hikasensokuhou/20210206112503858.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】エヴォルヴモードはテストしなくても大丈夫なんだろうか",
-   "link": "https://ff14hikasensokuhou.com/e/29934",
-   "date": 1796026918000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425061838fdbs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインはDC統合後に試合環境が悪化した？",
-   "link": "https://ff14hikasensokuhou.com/e/29933",
-   "date": 1796011213000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】日本の闘獣練ランキング、ランクインすることすらきつすぎる･･･",
-   "link": "https://ff14hikasensokuhou.com/e/29932",
-   "date": 1796000438000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "使うゲーム機を1台に絞りたいけど無理だよな",
-   "link": "https://ff14hikasensokuhou.com/e/29931",
-   "date": 1795989641000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】オンサルの北橋に行くのは悪手？中央が膠着している状況で北に向かう意味を巡って議論",
-   "link": "https://ff14hikasensokuhou.com/e/29929",
-   "date": 1795960848000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】ギャザクラを最速で上げたい場合どうしたらいいの？",
-   "link": "https://ff14hikasensokuhou.com/e/29930",
-   "date": 1795950024000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/2017052722125147b.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "銃があるのに剣を使う世界観のゲーム、総じて意味が分からない件",
-   "link": "https://ff14hikasensokuhou.com/e/29928",
-   "date": 1795939227000,
-   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/202611291638495cbs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】キーバウンドブロウラーの辞書登録、お前ら的にはあり？なし？",
-   "link": "https://ff14hikasensokuhou.com/e/29927",
-   "date": 1795932011000,
-   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/dJO06GAiSItDfzWRZ3JC0zsXlgs.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】モブハントはDC間で確執があるってマジ？ManaとGaiaの関係を巡って意見が分かれる",
-   "link": "https://ff14hikasensokuhou.com/e/29926",
-   "date": 1795924833000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161116234725c9d.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインにもアチーブメントを追加してほしい",
-   "link": "https://ff14hikasensokuhou.com/e/29925",
-   "date": 1795917632000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "オープンワールドのゲームって足跡がつかないゲームが多いよな",
-   "link": "https://ff14hikasensokuhou.com/e/29924",
-   "date": 1795867221000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】サブステの存在意義とは？「もう廃止でよくない？」との意見も",
-   "link": "https://ff14hikasensokuhou.com/e/29923",
-   "date": 1795860040000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160809003925510.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】白銀から零式の傭兵募集が増える？週1ドロップ確定の仕様変更で環境はどう変わる",
-   "link": "https://ff14hikasensokuhou.com/e/29922",
-   "date": 1795852827000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】「初見です」と申告してくれれば待つけど…何も言わずに配慮を求めるのは違う？",
-   "link": "https://ff14hikasensokuhou.com/e/29921",
-   "date": 1795842048000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】？？？「FLはむしろ遠隔が喋るべき」",
-   "link": "https://ff14hikasensokuhou.com/e/29920",
-   "date": 1795833040000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】今振り返ると新生のフィールドが一番好き？レベル1でも冒険できる世界が魅力",
-   "link": "https://ff14hikasensokuhou.com/e/29919",
-   "date": 1795824144000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161201093013e0e.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "ネトゲで勝手に女性だと思われてるみたいなんだがどうしよう",
-   "link": "https://ff14hikasensokuhou.com/e/29918",
-   "date": 1795788046000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/2025111207281120f.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】お前らって魔獣使いの攻略手帳やってるの？",
-   "link": "https://ff14hikasensokuhou.com/e/29917",
-   "date": 1795780833000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/202603132117056a2s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインの勝率は経験で上がる？2700戦かけて少しずつ成績を伸ばす人も",
-   "link": "https://ff14hikasensokuhou.com/e/29916",
-   "date": 1795773656000,
-   "img": "https://blog-imgs-156.fc2.com/f/f/1/ff14hikasensokuhou/20250207203610000s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "ファイナルファンタジーやったことないワイは異端か？",
-   "link": "https://ff14hikasensokuhou.com/e/29915",
-   "date": 1795766412000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】ワイ、Mサイズのハウスが欲しくて地道に金策中",
-   "link": "https://ff14hikasensokuhou.com/e/29914",
-   "date": 1795755628000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/201607032354119cc.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】IDは2グループまとめが基本？まとめ狩りが怖いナイトから不安の声",
-   "link": "https://ff14hikasensokuhou.com/e/29913",
-   "date": 1795748454000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160825215455336.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】召喚士を始めた初心者、クロスホットバーがスキルでいっぱいになってしまう",
-   "link": "https://ff14hikasensokuhou.com/e/29912",
-   "date": 1795737615000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160825010741f96.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインの固定PTは連携より味方ガチャ対策？野良プレイヤーへの辛辣な意見",
-   "link": "https://ff14hikasensokuhou.com/e/29911",
-   "date": 1795701648000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】クロの空想帳って実はかなりおいしい？AIに勧められて初めて活用したプレイヤー",
-   "link": "https://ff14hikasensokuhou.com/e/29910",
-   "date": 1795690804000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160929164208ba6.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】アライアンスレイドにもコンサポを実装してほしい？道中の読み物をゆっくり読めない問題",
-   "link": "https://ff14hikasensokuhou.com/e/29909",
-   "date": 1795680016000,
-   "img": "https://blog-imgs-162.fc2.com/f/f/1/ff14hikasensokuhou/20250806063153e84.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "お前らは大丈夫？流出したパスワードの組み合わせランキングがこちら",
-   "link": "https://ff14hikasensokuhou.com/e/29908",
-   "date": 1795669258000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260403081014437s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】白銀のワンダラー実装後は木人が混雑！？エヴォルヴの操作練習に励むプレイヤーたち",
-   "link": "https://ff14hikasensokuhou.com/e/29907",
-   "date": 1795662038000,
-   "img": "https://blog-imgs-118.fc2.com/f/f/1/ff14hikasensokuhou/20180117155052aa4.jpg"
+   "src": "yan",
+   "title": "【FF14】FL「与ダメもアシストも1ページ目なのに勝率が上がらない」→「9割方は運」「1000戦やって30%は実力だと思う」「運ゲーでも期待値は上げられる」",
+   "link": "https://yan-flash.com/articles/frontline-win-rate-luck-or-skill",
+   "date": 1796079701000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -668,20 +472,6 @@
    "title": "【FF14】FL「内部レートで上から72人ピックしたら？」→「ガチガチになるほど窮屈」「遠隔を強化しろ」→「実は強いので強化したらあかん」",
    "link": "https://yan-flash.com/articles/fl-internal-rating-and-ranged-balance",
    "date": 1794873683000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「新規って実際に増えてるの？」→「Switch2後は明らかに増えてる」「サチコメにSwitch2版から始めましたって書いてる人結構見る」",
-   "link": "https://yan-flash.com/articles/are-new-players-increasing-after-switch2",
-   "date": 1794866474000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「零式や絶に来てる時点でライトではない？」ライトとヘビーの線引きはどこにある",
-   "link": "https://yan-flash.com/articles/where-is-the-line-between-light-and-heavy-players",
-   "date": 1794830586000,
    "img": ""
   }
  ]
