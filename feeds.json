@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796107218289,
+ "updatedAt": 1796184267642,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -19,6 +19,20 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "マウント「でぶ黒チョコボ」が当たる！Xフォロー＆RPキャンペーン 第2弾実施！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/d7e2ea535f5f4064952bcd93d0e284de48d2c20b",
+   "date": 1796115600000,
+   "img": "https://img.finalfantasyxiv.com/t/d7e2ea535f5f4064952bcd93d0e284de48d2c20b.png?1796115529"
+  },
+  {
+   "src": "lodestone",
+   "title": "「ファンアートコンテスト 2026」入賞作品発表！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/b1f6d5a5cf7ed24f50ec035fe300cf0a72260f9d",
+   "date": 1796112000000,
+   "img": "https://img.finalfantasyxiv.com/t/b1f6d5a5cf7ed24f50ec035fe300cf0a72260f9d.jpg?1796112653"
+  },
   {
    "src": "lodestone",
    "title": "エオルゼアカフェで「星芒祭」「降神祭」イベント実施決定！",
@@ -146,20 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/fe151e9b80fbf255a5b356c47cd672a467e68a9f.jpg?1794293768"
   },
   {
-   "src": "lodestone",
-   "title": "7.58パッチノート公開！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/1e4c13f59390f7353a83501156557f7fbad1dfbc",
-   "date": 1794220200000,
-   "img": "https://img.finalfantasyxiv.com/t/1e4c13f59390f7353a83501156557f7fbad1dfbc.jpg?1794222696"
-  },
-  {
-   "src": "lodestone",
-   "title": "11月9日（月）から全国のサントリー自販機に「至天の座アルカディア」のオリジナルラベル缶が登場！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/a0ee42e191405ee634ff173aa26625367fea4a30",
-   "date": 1794214800000,
-   "img": "https://img.finalfantasyxiv.com/t/a0ee42e191405ee634ff173aa26625367fea4a30.png?1795511542"
-  },
-  {
    "src": "yt-official",
    "title": "Rise of the Wolves - North American Community Team PvP Stream (November 2026)",
    "link": "https://www.youtube.com/watch?v=cNVwIiILY3o",
@@ -263,6 +263,20 @@
    "link": "https://www.youtube.com/watch?v=lXK6Kcdfeew",
    "date": 1793420759000,
    "img": "https://i1.ytimg.com/vi/lXK6Kcdfeew/hqdefault.jpg"
+  },
+  {
+   "src": "yan",
+   "title": "【FF14】FL「ヴァイパーの蛇鱗術ってどこで使うの？」→「ブラバス蛇鱗蛇行をループするとマジタンク」「ヴのノリで戦士出すと光の速さで蒸発」",
+   "link": "https://yan-flash.com/articles/frontline-viper-when-to-use-defense",
+   "date": 1796180605000,
+   "img": ""
+  },
+  {
+   "src": "yan",
+   "title": "【FF14】「間を空けてもギミックって覚えてられる？」→「気合い入れて予習したのは数年前のでも覚えてる」「過去絶は自分の録画みてもギミック思い出せない自信がある」",
+   "link": "https://yan-flash.com/articles/remembering-raid-mechanics-after-a-break",
+   "date": 1796166185000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -458,20 +472,6 @@
    "title": "【FF14】FL「竜騎士でキルできなく遠隔に逃げたわ」→「アシストとれてればいい」「キル稼ぐならモンクか侍でスマイト」",
    "link": "https://yan-flash.com/articles/fl-dragoon-no-kills-switched-to-ranged",
    "date": 1795057299000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】漆黒は今まで遊んできた人に最高だった話？「絶賛されてるって情報でやると肩透かしくらう」「水晶公の話がよくて、何故かラハへの好感度まで上がったわ」",
-   "link": "https://yan-flash.com/articles/shadowbringers-best-for-longtime-players-crystal-exarch",
-   "date": 1795042887000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「内部レートで上から72人ピックしたら？」→「ガチガチになるほど窮屈」「遠隔を強化しろ」→「実は強いので強化したらあかん」",
-   "link": "https://yan-flash.com/articles/fl-internal-rating-and-ranged-balance",
-   "date": 1794873683000,
    "img": ""
   }
  ]
