@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796184267642,
+ "updatedAt": 1796270873394,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -10,8 +10,8 @@
    "count": 15
   },
   "hikasen": {
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 30
   },
   "yan": {
    "ok": true,
@@ -19,6 +19,13 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "「第94回 FFXIV PLL」12月4日（金）、放送迫る！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/191309a4484918ca450c38bd5f554b1bc3f23f42",
+   "date": 1796198400000,
+   "img": "https://img.finalfantasyxiv.com/t/191309a4484918ca450c38bd5f554b1bc3f23f42.png?1796197572"
+  },
   {
    "src": "lodestone",
    "title": "マウント「でぶ黒チョコボ」が当たる！Xフォロー＆RPキャンペーン 第2弾実施！",
@@ -153,13 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/bacfdc4ad48e7b4e2457605579c94d94fe47e8a5.jpg?1794303171"
   },
   {
-   "src": "lodestone",
-   "title": "横浜・みなとみらいに「SQUARE ENIX POP UP STORE」が期間限定オープン！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/fe151e9b80fbf255a5b356c47cd672a467e68a9f",
-   "date": 1794294000000,
-   "img": "https://img.finalfantasyxiv.com/t/fe151e9b80fbf255a5b356c47cd672a467e68a9f.jpg?1794293768"
-  },
-  {
    "src": "yt-official",
    "title": "Rise of the Wolves - North American Community Team PvP Stream (November 2026)",
    "link": "https://www.youtube.com/watch?v=cNVwIiILY3o",
@@ -263,6 +263,230 @@
    "link": "https://www.youtube.com/watch?v=lXK6Kcdfeew",
    "date": 1793420759000,
    "img": "https://i1.ytimg.com/vi/lXK6Kcdfeew/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】高難易度は結局「覚えゲー」なのか？決められた動きを練習する攻略スタイルに疑問",
+   "link": "https://ff14hikasensokuhou.com/e/29949",
+   "date": 1796270411000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】お前らはパッドとキーマウ、どっちで遊んでるの？",
+   "link": "https://ff14hikasensokuhou.com/e/29948",
+   "date": 1796259648000,
+   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161129061205a43.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】冒険者小隊・フェイス・コンサポ、そろそろ1つのシステムに統一できないの？",
+   "link": "https://ff14hikasensokuhou.com/e/29947",
+   "date": 1796216443000,
+   "img": "https://blog-imgs-130.fc2.com/f/f/1/ff14hikasensokuhou/201907030748338d4.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "イライラするだけのゲームって何で消えたの？",
+   "link": "https://ff14hikasensokuhou.com/e/29946",
+   "date": 1796205608000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】闘獣練はもっと評価されてもよかった？面白さに気づくまでのハードルが高すぎる問題",
+   "link": "https://ff14hikasensokuhou.com/e/29945",
+   "date": 1796194839000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/202603132117056a2s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】フロントライン初心者なんだけどオススメの近接ジョブある？",
+   "link": "https://ff14hikasensokuhou.com/e/29944",
+   "date": 1796184009000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】零式専用の演出やBGMを見てもらいたい？「改」を用意する理由とは",
+   "link": "https://ff14hikasensokuhou.com/e/29943",
+   "date": 1796176805000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "ぶっちゃけゲームのグラなんてPS3で十分だよな",
+   "link": "https://ff14hikasensokuhou.com/e/29942",
+   "date": 1796130008000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251207122218b07.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】DC統合後のマッチングでヒーラーが難しくなった？被弾しまくる味方に困惑",
+   "link": "https://ff14hikasensokuhou.com/e/29941",
+   "date": 1796119209000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160802181007e08.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "ゲームのサブスクってなんで普及しないんだろ？",
+   "link": "https://ff14hikasensokuhou.com/e/29940",
+   "date": 1796108406000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】8.0以降「暗黒騎士」のブラナイはどうなると思う？",
+   "link": "https://ff14hikasensokuhou.com/e/29939",
+   "date": 1796097659000,
+   "img": "https://blog-imgs-202.fc2.com/f/f/1/ff14hikasensokuhou/20170425022453225.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】モグコレパート2始まるけど取るものある？",
+   "link": "https://ff14hikasensokuhou.com/e/29938",
+   "date": 1796085300000,
+   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/2016122817553346c.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "お前らまだMMOやってる？",
+   "link": "https://ff14hikasensokuhou.com/e/29937",
+   "date": 1796076053000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_gamen.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】フロントラインで遠隔が微妙と言われる理由何？",
+   "link": "https://ff14hikasensokuhou.com/e/29936",
+   "date": 1796047254000,
+   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180506234609a12.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】ゼノスって実際そんなに嫌われていたの？",
+   "link": "https://ff14hikasensokuhou.com/e/29935",
+   "date": 1796036456000,
+   "img": "https://blog-imgs-139.fc2.com/f/f/1/ff14hikasensokuhou/20210206112503858.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】エヴォルヴモードはテストしなくても大丈夫なんだろうか",
+   "link": "https://ff14hikasensokuhou.com/e/29934",
+   "date": 1796026918000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425061838fdbs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】フロントラインはDC統合後に試合環境が悪化した？",
+   "link": "https://ff14hikasensokuhou.com/e/29933",
+   "date": 1796011213000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】日本の闘獣練ランキング、ランクインすることすらきつすぎる･･･",
+   "link": "https://ff14hikasensokuhou.com/e/29932",
+   "date": 1796000438000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "使うゲーム機を1台に絞りたいけど無理だよな",
+   "link": "https://ff14hikasensokuhou.com/e/29931",
+   "date": 1795989641000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】オンサルの北橋に行くのは悪手？中央が膠着している状況で北に向かう意味を巡って議論",
+   "link": "https://ff14hikasensokuhou.com/e/29929",
+   "date": 1795960848000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】ギャザクラを最速で上げたい場合どうしたらいいの？",
+   "link": "https://ff14hikasensokuhou.com/e/29930",
+   "date": 1795950024000,
+   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/2017052722125147b.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "銃があるのに剣を使う世界観のゲーム、総じて意味が分からない件",
+   "link": "https://ff14hikasensokuhou.com/e/29928",
+   "date": 1795939227000,
+   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/202611291638495cbs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】キーバウンドブロウラーの辞書登録、お前ら的にはあり？なし？",
+   "link": "https://ff14hikasensokuhou.com/e/29927",
+   "date": 1795932011000,
+   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/dJO06GAiSItDfzWRZ3JC0zsXlgs.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】モブハントはDC間で確執があるってマジ？ManaとGaiaの関係を巡って意見が分かれる",
+   "link": "https://ff14hikasensokuhou.com/e/29926",
+   "date": 1795924833000,
+   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161116234725c9d.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】フロントラインにもアチーブメントを追加してほしい",
+   "link": "https://ff14hikasensokuhou.com/e/29925",
+   "date": 1795917632000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "オープンワールドのゲームって足跡がつかないゲームが多いよな",
+   "link": "https://ff14hikasensokuhou.com/e/29924",
+   "date": 1795867221000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】サブステの存在意義とは？「もう廃止でよくない？」との意見も",
+   "link": "https://ff14hikasensokuhou.com/e/29923",
+   "date": 1795860040000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160809003925510.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】白銀から零式の傭兵募集が増える？週1ドロップ確定の仕様変更で環境はどう変わる",
+   "link": "https://ff14hikasensokuhou.com/e/29922",
+   "date": 1795852827000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】「初見です」と申告してくれれば待つけど…何も言わずに配慮を求めるのは違う？",
+   "link": "https://ff14hikasensokuhou.com/e/29921",
+   "date": 1795842048000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】？？？「FLはむしろ遠隔が喋るべき」",
+   "link": "https://ff14hikasensokuhou.com/e/29920",
+   "date": 1795833040000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+  },
+  {
+   "src": "yan",
+   "title": "【FF14】黄金「続き物だから〜新生みたいなものだから〜って言うけど」→「新生の方が明確にクソいよ」「紅蓮はゴールがブレなかった、黄金は目的が二転三転」",
+   "link": "https://yan-flash.com/articles/dawntrail-vs-arr-story-comparison",
+   "date": 1796252665000,
+   "img": ""
+  },
+  {
+   "src": "yan",
+   "title": "【FF14】「ガレマール帝国はなんやったんや、ほぼナレーションで滅びた」→「帝国いらんいらん言われまくってた」「帝国は漆黒で戦う機会を完全に逃した」",
+   "link": "https://yan-flash.com/articles/garlean-empire-ending-story",
+   "date": 1796202224000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -458,20 +682,6 @@
    "title": "【FF14】「現行プレイヤーはストーリー至上主義過ぎる気もする」→「ネトゲのストーリー部分はオマケくらい」「多数派はストーリーやってねって向けとくのが安牌」",
    "link": "https://yan-flash.com/articles/too-story-centric-skip-adventure-log-debate",
    "date": 1795078917000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】継続感謝のギフトボックス「外れを引いた俺が泣いてるでしょ」→「その涙がお前を強くする」「ボックスで幻想薬出るってマジ？」",
-   "link": "https://yan-flash.com/articles/loyalty-gift-box-gacha-reactions",
-   "date": 1795068110000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「竜騎士でキルできなく遠隔に逃げたわ」→「アシストとれてればいい」「キル稼ぐならモンクか侍でスマイト」",
-   "link": "https://yan-flash.com/articles/fl-dragoon-no-kills-switched-to-ranged",
-   "date": 1795057299000,
    "img": ""
   }
  ]
