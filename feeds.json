@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796270873394,
+ "updatedAt": 1796362068666,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -21,6 +21,20 @@
  "items": [
   {
    "src": "lodestone",
+   "title": "ジャンプフェスタ2027 出展情報",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/eaed09e82cbe3b287028b239b540eafde44352e7",
+   "date": 1796353200000,
+   "img": "https://img.finalfantasyxiv.com/t/eaed09e82cbe3b287028b239b540eafde44352e7.jpg?1796353605"
+  },
+  {
+   "src": "lodestone",
+   "title": "「EVERCOLD 7-inch Vinyl Single」 予約開始！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/9217f5b00f38e8d091bfc1b191b5eb49c1320909",
+   "date": 1796281200000,
+   "img": "https://img.finalfantasyxiv.com/t/9217f5b00f38e8d091bfc1b191b5eb49c1320909.png?1796282319"
+  },
+  {
+   "src": "lodestone",
    "title": "「第94回 FFXIV PLL」12月4日（金）、放送迫る！",
    "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/191309a4484918ca450c38bd5f554b1bc3f23f42",
    "date": 1796198400000,
@@ -38,7 +52,7 @@
    "title": "「ファンアートコンテスト 2026」入賞作品発表！",
    "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/b1f6d5a5cf7ed24f50ec035fe300cf0a72260f9d",
    "date": 1796112000000,
-   "img": "https://img.finalfantasyxiv.com/t/b1f6d5a5cf7ed24f50ec035fe300cf0a72260f9d.jpg?1796112653"
+   "img": "https://img.finalfantasyxiv.com/t/b1f6d5a5cf7ed24f50ec035fe300cf0a72260f9d.jpg?1796349597"
   },
   {
    "src": "lodestone",
@@ -146,18 +160,25 @@
    "img": "https://img.finalfantasyxiv.com/t/fbefcdfb376b910a31040f6572c61c716b7e7dc2.jpg?1794384055"
   },
   {
-   "src": "lodestone",
-   "title": "「ファイナルファンタジーXIV」 x 「TUBBZ」コラボレーショングッズが登場！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/ac3ad9a7f0fe831ab6f9baf8fefbc50c510033dc",
-   "date": 1794382200000,
-   "img": "https://img.finalfantasyxiv.com/t/ac3ad9a7f0fe831ab6f9baf8fefbc50c510033dc.jpg?1794381687"
+   "src": "yt-official",
+   "title": "#クリコン 初心者ガイド動画「\"基本ルール\"をチェックしよう」編 #FFXIV #FF14",
+   "link": "https://www.youtube.com/shorts/4WxtAfY8wQo",
+   "date": 1796360308000,
+   "img": "https://i1.ytimg.com/vi/4WxtAfY8wQo/hqdefault.jpg"
   },
   {
-   "src": "lodestone",
-   "title": "クリスタルコンフリクト「シーズン21」閉幕＆「シーズン22」開幕！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/bacfdc4ad48e7b4e2457605579c94d94fe47e8a5",
-   "date": 1794303000000,
-   "img": "https://img.finalfantasyxiv.com/t/bacfdc4ad48e7b4e2457605579c94d94fe47e8a5.jpg?1794303171"
+   "src": "yt-official",
+   "title": "#クリコン 初心者ガイド動画「活躍するための\"3つの鉄則\"」編 #FFXIV #FF14",
+   "link": "https://www.youtube.com/shorts/wdXwaZFoLnc",
+   "date": 1796360308000,
+   "img": "https://i4.ytimg.com/vi/wdXwaZFoLnc/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "#クリコン 初心者ガイド動画「時間切れからの\"大逆転\"」編 #FFXIV #FF14",
+   "link": "https://www.youtube.com/shorts/zaC_H5OptWE",
+   "date": 1796360308000,
+   "img": "https://i3.ytimg.com/vi/zaC_H5OptWE/hqdefault.jpg"
   },
   {
    "src": "yt-official",
@@ -244,25 +265,46 @@
    "img": "https://i1.ytimg.com/vi/haC0LgXzxJM/hqdefault.jpg"
   },
   {
-   "src": "yt-official",
-   "title": "FINAL FANTASY XIV: Evercold | Collector's Edition | Valhallar Odin",
-   "link": "https://www.youtube.com/watch?v=-K6aiJ52_ss",
-   "date": 1793420770000,
-   "img": "https://i2.ytimg.com/vi/-K6aiJ52_ss/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】IDはレベルシンクでスキル使えなくするのをやめてほしい",
+   "link": "https://ff14hikasensokuhou.com/e/29955",
+   "date": 1796360427000,
+   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715122858c83.jpg"
   },
   {
-   "src": "yt-official",
-   "title": "FINAL FANTASY XIV: Evercold Full Trailer",
-   "link": "https://www.youtube.com/watch?v=1RawyqQLQ54",
-   "date": 1793420763000,
-   "img": "https://i2.ytimg.com/vi/1RawyqQLQ54/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】今日のPLLはキャラメイク情報が中心？新機能やベンチマークへの期待が高まる",
+   "link": "https://ff14hikasensokuhou.com/e/29954",
+   "date": 1796353212000,
+   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/PLL.png"
   },
   {
-   "src": "yt-official",
-   "title": "FINAL FANTASY XIV: Evercold Full Trailer",
-   "link": "https://www.youtube.com/watch?v=lXK6Kcdfeew",
-   "date": 1793420759000,
-   "img": "https://i1.ytimg.com/vi/lXK6Kcdfeew/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】絶竜詩戦争「至天の陣：死刻」のプレステってそんなに難しいの？",
+   "link": "https://ff14hikasensokuhou.com/e/29953",
+   "date": 1796344474000,
+   "img": "https://blog-imgs-151.fc2.com/f/f/1/ff14hikasensokuhou/202203051338110d0s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】実際フロントラインって近接だけでいいわけでもないよな",
+   "link": "https://ff14hikasensokuhou.com/e/29952",
+   "date": 1796302859000,
+   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/2017052321363018d.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】過去キャラのそっくりさんより新鮮な仲間が欲しい？今後の冒険メンバーを考える",
+   "link": "https://ff14hikasensokuhou.com/e/29951",
+   "date": 1796292025000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】FLレンジのPvPアクションでイーグルアイが人気なのはなぜ？",
+   "link": "https://ff14hikasensokuhou.com/e/29950",
+   "date": 1796281250000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
   },
   {
    "src": "hikasen",
@@ -433,46 +475,18 @@
    "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161116234725c9d.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインにもアチーブメントを追加してほしい",
-   "link": "https://ff14hikasensokuhou.com/e/29925",
-   "date": 1795917632000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+   "src": "yan",
+   "title": "【FF14】「FFオリジンが安売りしてるから買って遊んでるけど、普通に面白くて驚いてるわ」→「秘話は深掘りだから別じゃない？」「15はオープンワールドでドライブと釣りを楽しむゲームだ」",
+   "link": "https://yan-flash.com/articles/ff-origin-ff15-cheap-fun-side-media",
+   "date": 1796353265000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "オープンワールドのゲームって足跡がつかないゲームが多いよな",
-   "link": "https://ff14hikasensokuhou.com/e/29924",
-   "date": 1795867221000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】サブステの存在意義とは？「もう廃止でよくない？」との意見も",
-   "link": "https://ff14hikasensokuhou.com/e/29923",
-   "date": 1795860040000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160809003925510.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】白銀から零式の傭兵募集が増える？週1ドロップ確定の仕様変更で環境はどう変わる",
-   "link": "https://ff14hikasensokuhou.com/e/29922",
-   "date": 1795852827000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】「初見です」と申告してくれれば待つけど…何も言わずに配慮を求めるのは違う？",
-   "link": "https://ff14hikasensokuhou.com/e/29921",
-   "date": 1795842048000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】？？？「FLはむしろ遠隔が喋るべき」",
-   "link": "https://ff14hikasensokuhou.com/e/29920",
-   "date": 1795833040000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+   "src": "yan",
+   "title": "【FF14】「やけに長持ちするオプはどうやってるの」→「チェイサーの人達の意識一番影響大きいかな」「GTをちゃんと設定出来ない奴が案外いるのかもな」",
+   "link": "https://yan-flash.com/articles/gorge-oppressor-how-to-survive",
+   "date": 1796338847000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -668,20 +682,6 @@
    "title": "【FF14】魔獣使いは需要を読み違えた？「真に求められてたのはFF11の獣使いみたいなペットジョブ」「連れて歩きたいモンスターが少なすぎ」",
    "link": "https://yan-flash.com/articles/beastmaster-misread-demand-pet-job",
    "date": 1795143772000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「エヴァコラボに2年つきあわされるのはちとキツイ」→「ニーアも似たようなもん」「11はファンサ、ニーアは何向けかわからん」",
-   "link": "https://yan-flash.com/articles/eva-collab-two-years-nier-vs-ff11-raids",
-   "date": 1795129353000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「現行プレイヤーはストーリー至上主義過ぎる気もする」→「ネトゲのストーリー部分はオマケくらい」「多数派はストーリーやってねって向けとくのが安牌」",
-   "link": "https://yan-flash.com/articles/too-story-centric-skip-adventure-log-debate",
-   "date": 1795078917000,
    "img": ""
   }
  ]
