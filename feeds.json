@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796362068666,
+ "updatedAt": 1796393015306,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -19,6 +19,13 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "「FANTASIAN Neo Dimension」コラボレーションアイテム再販開始！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/93d11516a58bdf79d5f624c1c834cf2e08a3fccd",
+   "date": 1796371200000,
+   "img": "https://img.finalfantasyxiv.com/t/93d11516a58bdf79d5f624c1c834cf2e08a3fccd.png?1796372193"
+  },
   {
    "src": "lodestone",
    "title": "ジャンプフェスタ2027 出展情報",
@@ -153,11 +160,18 @@
    "img": "https://img.finalfantasyxiv.com/t/4462a3ecc24d59617ce5019becaa487702a07400.jpg?1794475270"
   },
   {
-   "src": "lodestone",
-   "title": "『ファイナルファンタジーXIV』×『ファイナルファンタジーXVI』クロスオーバーイベント再演！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/fbefcdfb376b910a31040f6572c61c716b7e7dc2",
-   "date": 1794384000000,
-   "img": "https://img.finalfantasyxiv.com/t/fbefcdfb376b910a31040f6572c61c716b7e7dc2.jpg?1794384055"
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: Evercold Benchmark Trailer",
+   "link": "https://www.youtube.com/watch?v=LnM5Zm3J25I",
+   "date": 1796382420000,
+   "img": "https://i1.ytimg.com/vi/LnM5Zm3J25I/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
+   "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
+   "date": 1794894714000,
+   "img": "https://i4.ytimg.com/vi/c00DlNKBQmU/hqdefault.jpg"
   },
   {
    "src": "yt-official",
@@ -186,13 +200,6 @@
    "link": "https://www.youtube.com/watch?v=cNVwIiILY3o",
    "date": 1795058482000,
    "img": "https://i4.ytimg.com/vi/cNVwIiILY3o/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
-   "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
-   "date": 1794894714000,
-   "img": "https://i4.ytimg.com/vi/c00DlNKBQmU/hqdefault.jpg"
   },
   {
    "src": "yt-official",
@@ -258,11 +265,32 @@
    "img": "https://i4.ytimg.com/vi/7T3WZf1he_k/hqdefault.jpg"
   },
   {
-   "src": "yt-official",
-   "title": "山峡の涼風 ～オルコ・パチャ：昼～ / \"Windswept Echoes\" | Piano Concert | Fan Festival 2026 in Tokyo",
-   "link": "https://www.youtube.com/watch?v=haC0LgXzxJM",
-   "date": 1793443370000,
-   "img": "https://i1.ytimg.com/vi/haC0LgXzxJM/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】ついにキャラクリがフルカラーに対応するわけだが",
+   "link": "https://ff14hikasensokuhou.com/e/29959",
+   "date": 1796387878000,
+   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/202612042136342e1s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】白銀のワンダラーの「ベンチマークトレーラー」が公開！ベンチマークは12月7日に公開！",
+   "link": "https://ff14hikasensokuhou.com/e/29958",
+   "date": 1796382556000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】歴代の零式1層で一番グダったのはどこ？",
+   "link": "https://ff14hikasensokuhou.com/e/29957",
+   "date": 1796378426000,
+   "img": "https://blog-imgs-151.fc2.com/f/f/1/ff14hikasensokuhou/20220901184735f01s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】1タゲや◎タゲが乱立するフロントライン、味方のマーカー指定がバラバラすぎる",
+   "link": "https://ff14hikasensokuhou.com/e/29956",
+   "date": 1796367649000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
   },
   {
    "src": "hikasen",
@@ -447,32 +475,11 @@
    "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】ギャザクラを最速で上げたい場合どうしたらいいの？",
-   "link": "https://ff14hikasensokuhou.com/e/29930",
-   "date": 1795950024000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/2017052722125147b.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "銃があるのに剣を使う世界観のゲーム、総じて意味が分からない件",
-   "link": "https://ff14hikasensokuhou.com/e/29928",
-   "date": 1795939227000,
-   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/202611291638495cbs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】キーバウンドブロウラーの辞書登録、お前ら的にはあり？なし？",
-   "link": "https://ff14hikasensokuhou.com/e/29927",
-   "date": 1795932011000,
-   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/dJO06GAiSItDfzWRZ3JC0zsXlgs.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】モブハントはDC間で確執があるってマジ？ManaとGaiaの関係を巡って意見が分かれる",
-   "link": "https://ff14hikasensokuhou.com/e/29926",
-   "date": 1795924833000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161116234725c9d.jpg"
+   "src": "yan",
+   "title": "【FF14】「FF9やってないからゼレニアの元ネタ知らんくて」→「雑に消費すんなって話でしょ」「8は何かとスルーされがちなのにエデンで丁寧に扱われて感動したよ」",
+   "link": "https://yan-flash.com/articles/zelenia-ff9-vs-eden-ff8-references",
+   "date": 1796374885000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「8・9・12・13は発売直後は評価低かった」FF9のラスボス永遠の闇は意味不明だった？「エンディングが1億点で全部許される」",
    "link": "https://yan-flash.com/articles/ff9-necron-final-boss-and-saga-frontier2",
    "date": 1795165383000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】魔獣使いは需要を読み違えた？「真に求められてたのはFF11の獣使いみたいなペットジョブ」「連れて歩きたいモンスターが少なすぎ」",
-   "link": "https://yan-flash.com/articles/beastmaster-misread-demand-pet-job",
-   "date": 1795143772000,
    "img": ""
   }
  ]
