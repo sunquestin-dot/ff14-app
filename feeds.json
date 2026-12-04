@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796393015306,
+ "updatedAt": 1796421971235,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -161,17 +161,24 @@
   },
   {
    "src": "yt-official",
+   "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
+   "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
+   "date": 1796395789000,
+   "img": "https://i4.ytimg.com/vi/c00DlNKBQmU/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "THE PRIMALS Live at Download Festival 2026 | Full Set & Behind the Scenes",
+   "link": "https://www.youtube.com/watch?v=CxufvYXzJi0",
+   "date": 1796394241000,
+   "img": "https://i4.ytimg.com/vi/CxufvYXzJi0/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
    "title": "FINAL FANTASY XIV: Evercold Benchmark Trailer",
    "link": "https://www.youtube.com/watch?v=LnM5Zm3J25I",
    "date": 1796382420000,
    "img": "https://i1.ytimg.com/vi/LnM5Zm3J25I/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
-   "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
-   "date": 1794894714000,
-   "img": "https://i4.ytimg.com/vi/c00DlNKBQmU/hqdefault.jpg"
   },
   {
    "src": "yt-official",
@@ -256,13 +263,6 @@
    "link": "https://www.youtube.com/watch?v=IUtPVmCtltY",
    "date": 1793519283000,
    "img": "https://i2.ytimg.com/vi/IUtPVmCtltY/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "ファイナルファンタジーXIV × ディーゼル スタイリングコンテスト｜ディーゼル特別賞 受賞コーディネート",
-   "link": "https://www.youtube.com/watch?v=7T3WZf1he_k",
-   "date": 1793512146000,
-   "img": "https://i4.ytimg.com/vi/7T3WZf1he_k/hqdefault.jpg"
   },
   {
    "src": "hikasen",
