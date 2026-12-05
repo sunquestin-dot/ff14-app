@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796421971235,
+ "updatedAt": 1796442264240,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,20 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】キャラクリの幅が広がりそう？PLLみてどう思った？",
+   "link": "https://ff14hikasensokuhou.com/e/29961",
+   "date": 1796439604000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】ヒドゥンゴージもテコ入れしてほしい",
+   "link": "https://ff14hikasensokuhou.com/e/29960",
+   "date": 1796429482000,
+   "img": "https://blog-imgs-126.fc2.com/f/f/1/ff14hikasensokuhou/2019031217164321b.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】ついにキャラクリがフルカラーに対応するわけだが",
    "link": "https://ff14hikasensokuhou.com/e/29959",
    "date": 1796387878000,
@@ -461,18 +475,18 @@
    "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
   },
   {
-   "src": "hikasen",
-   "title": "使うゲーム機を1台に絞りたいけど無理だよな",
-   "link": "https://ff14hikasensokuhou.com/e/29931",
-   "date": 1795989641000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+   "src": "yan",
+   "title": "【FF14】FL「攻撃バフとしてスウィフト使うのって1試合に何回あるんだ」→「スマイトは有利をもっと有利に」「スマイトが単純にあらゆる場面で強すぎる」",
+   "link": "https://yan-flash.com/articles/frontline-role-action-smite-swift-bulwark",
+   "date": 1796439752000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】オンサルの北橋に行くのは悪手？中央が膠着している状況で北に向かう意味を巡って議論",
-   "link": "https://ff14hikasensokuhou.com/e/29929",
-   "date": 1795960848000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+   "src": "yan",
+   "title": "【FF14】「キャラクリだけで単独PLLやるんだから相当変わると思っていいの？」→「アウラなら角を自由に選べるようになる」「このゲーム、情報の出し惜しみをしてよかった試しが一つもない」",
+   "link": "https://yan-flash.com/articles/pll-character-creation-update-expectations",
+   "date": 1796425335000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -668,20 +682,6 @@
    "title": "【FF14】軽減表サイト「LoPo」が大型アップデート　スマホの軽減表を作り直し、ハウジングの制作依頼やDiscordで使える予定表も",
    "link": "https://yan-flash.com/articles/ff14-lopo-november-update",
    "date": 1795223021000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】初心者の頃の自分に言いたいこと「14の後悔は99%対人」「移動操作はさっさとレガシーにしろ」「黒魔じゃなくヒーラーやれ」",
-   "link": "https://yan-flash.com/articles/advice-to-beginner-self-legacy-controls",
-   "date": 1795215815000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「8・9・12・13は発売直後は評価低かった」FF9のラスボス永遠の闇は意味不明だった？「エンディングが1億点で全部許される」",
-   "link": "https://yan-flash.com/articles/ff9-necron-final-boss-and-saga-frontier2",
-   "date": 1795165383000,
    "img": ""
   }
  ]
