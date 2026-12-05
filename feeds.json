@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796442264240,
+ "updatedAt": 1796475556514,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,27 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】8.0以降も幻討滅戦は実装されるのか",
+   "link": "https://ff14hikasensokuhou.com/e/29964",
+   "date": 1796468408000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20161007232733efe.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】暁月零式の装備って全体的に人気あるよな",
+   "link": "https://ff14hikasensokuhou.com/e/29963",
+   "date": 1796457603000,
+   "img": "https://blog-imgs-151.fc2.com/f/f/1/ff14hikasensokuhou/20221016133007d13s.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】？？？「IDのボス部屋ですぐにタゲを取ってくれないタンクさんはどういう了見なんですか？」",
+   "link": "https://ff14hikasensokuhou.com/e/29962",
+   "date": 1796446840000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/201609172322314d8.jpg"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】キャラクリの幅が広がりそう？PLLみてどう思った？",
    "link": "https://ff14hikasensokuhou.com/e/29961",
    "date": 1796439604000,
@@ -454,25 +475,11 @@
    "img": "https://blog-imgs-139.fc2.com/f/f/1/ff14hikasensokuhou/20210206112503858.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】エヴォルヴモードはテストしなくても大丈夫なんだろうか",
-   "link": "https://ff14hikasensokuhou.com/e/29934",
-   "date": 1796026918000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425061838fdbs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインはDC統合後に試合環境が悪化した？",
-   "link": "https://ff14hikasensokuhou.com/e/29933",
-   "date": 1796011213000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】日本の闘獣練ランキング、ランクインすることすらきつすぎる･･･",
-   "link": "https://ff14hikasensokuhou.com/e/29932",
-   "date": 1796000438000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
+   "src": "yan",
+   "title": "【FF14】「鏡像世界で月にいったらレポリットたちに会えんの？」→「13世界の月に行かんかったか？」「月動かして逃げる段階でもその話一切無いので居ないと思う」",
+   "link": "https://yan-flash.com/articles/loporrits-on-mirror-shard-moons",
+   "date": 1796461368000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】FL「天誅がスマイトの下位互換気味」→「仕様上キルになりにくい」拘束中に他人が削るとキルを持っていかれる天誅の仕組み",
    "link": "https://yan-flash.com/articles/frontline-ninja-tenchu-kill-credit",
    "date": 1795230227000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】軽減表サイト「LoPo」が大型アップデート　スマホの軽減表を作り直し、ハウジングの制作依頼やDiscordで使える予定表も",
-   "link": "https://yan-flash.com/articles/ff14-lopo-november-update",
-   "date": 1795223021000,
    "img": ""
   }
  ]
