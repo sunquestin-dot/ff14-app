@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796606819484,
+ "updatedAt": 1796639151604,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -21,10 +21,17 @@
  "items": [
   {
    "src": "lodestone",
+   "title": "「ファイナルファンタジーXIV: 白銀のワンダラー」ベンチマークソフト公開！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/c030a3f099fcd27a34997952d4b2d0b661f3d8b1",
+   "date": 1796630400000,
+   "img": "https://img.finalfantasyxiv.com/t/c030a3f099fcd27a34997952d4b2d0b661f3d8b1.jpg?1796630707"
+  },
+  {
+   "src": "lodestone",
    "title": "「FANTASIAN Neo Dimension」コラボレーションアイテム再販開始！",
    "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/93d11516a58bdf79d5f624c1c834cf2e08a3fccd",
    "date": 1796371200000,
-   "img": "https://img.finalfantasyxiv.com/t/93d11516a58bdf79d5f624c1c834cf2e08a3fccd.png?1796372193"
+   "img": "https://img.finalfantasyxiv.com/t/93d11516a58bdf79d5f624c1c834cf2e08a3fccd.png?1796621905"
   },
   {
    "src": "lodestone",
@@ -153,13 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/b28e3ac0a7648cdac2f7790f1ba4ded08cdd3b72.jpg?1794556452"
   },
   {
-   "src": "lodestone",
-   "title": "「クリスタルコンフリクト」初心者ガイド動画 第1弾が公開！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/4462a3ecc24d59617ce5019becaa487702a07400",
-   "date": 1794474000000,
-   "img": "https://img.finalfantasyxiv.com/t/4462a3ecc24d59617ce5019becaa487702a07400.jpg?1794475270"
-  },
-  {
    "src": "yt-official",
    "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
    "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
@@ -263,6 +263,27 @@
    "link": "https://www.youtube.com/watch?v=IUtPVmCtltY",
    "date": 1793519283000,
    "img": "https://i2.ytimg.com/vi/IUtPVmCtltY/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】FLで与ダメ上位なのに勝てないのはなぜ？タンクの立ち回りを巡ってアドバイスが集まる",
+   "link": "https://ff14hikasensokuhou.com/e/29974",
+   "date": 1796630411000,
+   "img": "https://blog-imgs-119.fc2.com/f/f/1/ff14hikasensokuhou/201807261413112a2.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】麻雀を推しているのにゲーム部分は昔のまま？ドマ式麻雀の機能不足が気になる",
+   "link": "https://ff14hikasensokuhou.com/e/29973",
+   "date": 1796620454000,
+   "img": "https://blog-imgs-123.fc2.com/f/f/1/ff14hikasensokuhou/20190107090916a0a.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】レインボーゴーレムに乗れば羨ましがられる？苦労して取った報酬の見せ場問題",
+   "link": "https://ff14hikasensokuhou.com/e/29972",
+   "date": 1796611199000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
   },
   {
    "src": "hikasen",
@@ -454,25 +475,25 @@
    "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/202603132117056a2s.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】フロントライン初心者なんだけどオススメの近接ジョブある？",
-   "link": "https://ff14hikasensokuhou.com/e/29944",
-   "date": 1796184009000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+   "src": "yan",
+   "title": "【FF14】FL「モンクの絶空拳ってフロントラインだと使いどころムズくない？」→「LB警戒して、とりあえずふっとばしてる」「無敵のナイトもダメージはないけど吹き飛ぶのだ」",
+   "link": "https://yan-flash.com/articles/frontline-monk-knockback-usage",
+   "date": 1796634024000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】零式専用の演出やBGMを見てもらいたい？「改」を用意する理由とは",
-   "link": "https://ff14hikasensokuhou.com/e/29943",
-   "date": 1796176805000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+   "src": "yan",
+   "title": "【FF14】「定型文で、〇〇しないでほしい、みたいなやめてくれ的な表現がほしい」→「京都的な遠回しな嫌味」「否定形は大体通じないしハラスメント一直線」",
+   "link": "https://yan-flash.com/articles/quick-chat-polite-request-phrases",
+   "date": 1796623216000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "ぶっちゃけゲームのグラなんてPS3で十分だよな",
-   "link": "https://ff14hikasensokuhou.com/e/29942",
-   "date": 1796130008000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251207122218b07.png"
+   "src": "yan",
+   "title": "【FF14】「キャスから蘇生はなくしていい」→「レースですら赤召使われてるのに」「EVOが来たらさらにプレイヤーのユーティリティ性が重宝されるゲームになる気がしてる」",
+   "link": "https://yan-flash.com/articles/caster-raise-utility-debate",
+   "date": 1796612404000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -661,27 +682,6 @@
    "title": "【FF14】初対面からタメ口はアリ？「ネトゲの敬語は深入りしないでくれの意思表示」「口調が統一された世界は勘弁」",
    "link": "https://yan-flash.com/articles/casual-speech-vs-keigo-party-finder",
    "date": 1795316414000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「予習必須の文化がそもそもヤバい」→「協力型の高難易度で予習不要なゲームが思いつかない」「予習して失敗と予習せず失敗は全然違う」",
-   "link": "https://yan-flash.com/articles/prep-culture-raids-vs-monster-hunter",
-   "date": 1795302002000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】レベルレで範囲攻撃を一切しないタンク→「スリプルやリポーズが選択肢に出てこないなんて」「寝かせてもどうせDPSの範囲で起きる」",
-   "link": "https://yan-flash.com/articles/leveling-roulette-tank-no-aoe-sleep",
-   "date": 1795259046000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】黄金のオブリビオンは素人くさい？「肩書や設定と行動がミスマッチ」「ジオードに感情移入できてなかったのが問題」",
-   "link": "https://yan-flash.com/articles/dawntrail-oblivion-amateurish-story",
-   "date": 1795248240000,
    "img": ""
   }
  ]
