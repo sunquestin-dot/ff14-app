@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796556529787,
+ "updatedAt": 1796606819484,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,13 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】フロントラインで高揚付かないタンクって何が原因なの？",
+   "link": "https://ff14hikasensokuhou.com/e/29971",
+   "date": 1796594425000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】RTX 5090が100万円超え！？今のPC価格が高すぎてゲーミングPCを組む気になれないプレイヤーたち",
    "link": "https://ff14hikasensokuhou.com/e/29970",
    "date": 1796554810000,
@@ -468,11 +475,11 @@
    "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251207122218b07.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】DC統合後のマッチングでヒーラーが難しくなった？被弾しまくる味方に困惑",
-   "link": "https://ff14hikasensokuhou.com/e/29941",
-   "date": 1796119209000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160802181007e08.png"
+   "src": "yan",
+   "title": "【FF14】「そろそろ課金服はアカウント単位にするかパーツ毎のバラ売りにしろよな」→「楽譜は垢単位にして欲しいよなぁ」「若干バラ売り傾向にはなってきてるよ」",
+   "link": "https://yan-flash.com/articles/cash-shop-outfits-account-wide-request",
+   "date": 1796598284000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】黄金のオブリビオンは素人くさい？「肩書や設定と行動がミスマッチ」「ジオードに感情移入できてなかったのが問題」",
    "link": "https://yan-flash.com/articles/dawntrail-oblivion-amateurish-story",
    "date": 1795248240000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「天誅がスマイトの下位互換気味」→「仕様上キルになりにくい」拘束中に他人が削るとキルを持っていかれる天誅の仕組み",
-   "link": "https://yan-flash.com/articles/frontline-ninja-tenchu-kill-credit",
-   "date": 1795230227000,
    "img": ""
   }
  ]
