@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796639151604,
+ "updatedAt": 1796687895394,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,27 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】「Manaは他よりマシだった」は本当？フロントラインのDC統合前を巡って論争に",
+   "link": "https://ff14hikasensokuhou.com/e/29977",
+   "date": 1796680819000,
+   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715235818ecc.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】ベンチマークが配信されたわけだが",
+   "link": "https://ff14hikasensokuhou.com/e/29976",
+   "date": 1796652043000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "ワイ、ネトゲでもぼっちなのかよ…",
+   "link": "https://ff14hikasensokuhou.com/e/29975",
+   "date": 1796641200000,
+   "img": "https://blog-imgs-202.fc2.com/f/f/1/ff14hikasensokuhou/20170506164201641.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】FLで与ダメ上位なのに勝てないのはなぜ？タンクの立ち回りを巡ってアドバイスが集まる",
    "link": "https://ff14hikasensokuhou.com/e/29974",
    "date": 1796630411000,
@@ -454,25 +475,11 @@
    "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161129061205a43.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】冒険者小隊・フェイス・コンサポ、そろそろ1つのシステムに統一できないの？",
-   "link": "https://ff14hikasensokuhou.com/e/29947",
-   "date": 1796216443000,
-   "img": "https://blog-imgs-130.fc2.com/f/f/1/ff14hikasensokuhou/201907030748338d4.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "イライラするだけのゲームって何で消えたの？",
-   "link": "https://ff14hikasensokuhou.com/e/29946",
-   "date": 1796205608000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】闘獣練はもっと評価されてもよかった？面白さに気づくまでのハードルが高すぎる問題",
-   "link": "https://ff14hikasensokuhou.com/e/29945",
-   "date": 1796194839000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/202603132117056a2s.png"
+   "src": "yan",
+   "title": "【FF14】「白銀ベンチマーク結果を貼ってみないか？」→「髪と肌と目の色がカラーピッカーから選べる」「結果もなにも黄金から必要スペック変わってなくね」",
+   "link": "https://yan-flash.com/articles/evercold-benchmark-results",
+   "date": 1796684476000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】FLは「なんだかんだシルロが一番よくできたルール」→「新マップを作るとルールまで新しくなる」「コスモの惑星を戦場にして」",
    "link": "https://yan-flash.com/articles/frontline-seal-rock-best-rules-new-map",
    "date": 1795334426000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】初対面からタメ口はアリ？「ネトゲの敬語は深入りしないでくれの意思表示」「口調が統一された世界は勘弁」",
-   "link": "https://yan-flash.com/articles/casual-speech-vs-keigo-party-finder",
-   "date": 1795316414000,
    "img": ""
   }
  ]
