@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796687895394,
+ "updatedAt": 1796726777823,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -21,6 +21,13 @@
  "items": [
   {
    "src": "lodestone",
+   "title": "「闘獣練ランキング」シーズン2開幕！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/67d84264c508966a45eff3f2a77ff6de8d60b03a",
+   "date": 1796719500000,
+   "img": "https://img.finalfantasyxiv.com/t/67d84264c508966a45eff3f2a77ff6de8d60b03a.jpg?1796719853"
+  },
+  {
+   "src": "lodestone",
    "title": "「ファイナルファンタジーXIV: 白銀のワンダラー」ベンチマークソフト公開！",
    "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/c030a3f099fcd27a34997952d4b2d0b661f3d8b1",
    "date": 1796630400000,
@@ -31,7 +38,7 @@
    "title": "「FANTASIAN Neo Dimension」コラボレーションアイテム再販開始！",
    "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/93d11516a58bdf79d5f624c1c834cf2e08a3fccd",
    "date": 1796371200000,
-   "img": "https://img.finalfantasyxiv.com/t/93d11516a58bdf79d5f624c1c834cf2e08a3fccd.png?1796621905"
+   "img": "https://img.finalfantasyxiv.com/t/93d11516a58bdf79d5f624c1c834cf2e08a3fccd.png?1796720749"
   },
   {
    "src": "lodestone",
@@ -153,13 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/96473881ef22337b8ed49ab99b3131698159d590.png?1794812678"
   },
   {
-   "src": "lodestone",
-   "title": "チョコボレースVRが「ティフォニウム お台場」に登場！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/b28e3ac0a7648cdac2f7790f1ba4ded08cdd3b72",
-   "date": 1794556800000,
-   "img": "https://img.finalfantasyxiv.com/t/b28e3ac0a7648cdac2f7790f1ba4ded08cdd3b72.jpg?1794556452"
-  },
-  {
    "src": "yt-official",
    "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
    "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
@@ -263,6 +263,34 @@
    "link": "https://www.youtube.com/watch?v=IUtPVmCtltY",
    "date": 1793519283000,
    "img": "https://i2.ytimg.com/vi/IUtPVmCtltY/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "ゲームって一人でやると続かないよな",
+   "link": "https://ff14hikasensokuhou.com/e/29981",
+   "date": 1796725200000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260408082539b5d.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】フロントラインの勝率ってジョブによって変わるの？",
+   "link": "https://ff14hikasensokuhou.com/e/29980",
+   "date": 1796713225000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】宝物庫って戦士ならソロ攻略できるの？",
+   "link": "https://ff14hikasensokuhou.com/e/29978",
+   "date": 1796702413000,
+   "img": "https://blog-imgs-130.fc2.com/f/f/1/ff14hikasensokuhou/20190919221831bb5.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】三大地雷募集ワードｗｗｗｗｗｗ",
+   "link": "https://ff14hikasensokuhou.com/e/29979",
+   "date": 1796691609000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
   },
   {
    "src": "hikasen",
@@ -447,32 +475,18 @@
    "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/2017052321363018d.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】過去キャラのそっくりさんより新鮮な仲間が欲しい？今後の冒険メンバーを考える",
-   "link": "https://ff14hikasensokuhou.com/e/29951",
-   "date": 1796292025000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+   "src": "yan",
+   "title": "【FF14】FL「被ダメを吸わないプレイヤーはPVEだとギミック無視してるプレイヤーと同列」→「中の奴がブレイブハートかチキンハートか」「被ダメだけは一人前だわ…」",
+   "link": "https://yan-flash.com/articles/frontline-damage-taken-brave-or-chicken",
+   "date": 1796720512000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】FLレンジのPvPアクションでイーグルアイが人気なのはなぜ？",
-   "link": "https://ff14hikasensokuhou.com/e/29950",
-   "date": 1796281250000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】高難易度は結局「覚えゲー」なのか？決められた動きを練習する攻略スタイルに疑問",
-   "link": "https://ff14hikasensokuhou.com/e/29949",
-   "date": 1796270411000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】お前らはパッドとキーマウ、どっちで遊んでるの？",
-   "link": "https://ff14hikasensokuhou.com/e/29948",
-   "date": 1796259648000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161129061205a43.png"
+   "src": "yan",
+   "title": "【FF14】「ギンダラってなに？」→「キムチ鍋、寄せ鍋、どの鍋にも合うし煮付けや西京焼きもいいよね！」「まぁ略称で言うなら従来どおり白銀よな。」",
+   "link": "https://yan-flash.com/articles/gindara-abbreviation-confusion",
+   "date": 1796698890000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -668,20 +682,6 @@
    "title": "【FF14】「クリコンの方がよっぽど無駄、利用者ほぼいない」→「初参加アチーブは青魔カンストの2倍くらい多い」「青は2時間でカンストするぞ」",
    "link": "https://yan-flash.com/articles/crystalline-conflict-vs-blue-mage-population",
    "date": 1795474930000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「PLLは先の話ばかりで熱が冷める」→「青魔導士の延期は衝撃」「青にもエヴォルヴはあるのか」",
-   "link": "https://yan-flash.com/articles/pll-far-future-blue-mage-delay-evolve",
-   "date": 1795345232000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FLは「なんだかんだシルロが一番よくできたルール」→「新マップを作るとルールまで新しくなる」「コスモの惑星を戦場にして」",
-   "link": "https://yan-flash.com/articles/frontline-seal-rock-best-rules-new-map",
-   "date": 1795334426000,
    "img": ""
   }
  ]
