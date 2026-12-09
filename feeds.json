@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796799512868,
+ "updatedAt": 1796854633103,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -161,6 +161,13 @@
   },
   {
    "src": "yt-official",
+   "title": "Duty Commenced - North American Community Team Stream (December 2026)",
+   "link": "https://www.youtube.com/watch?v=9_XPDAkD2ug",
+   "date": 1796777025000,
+   "img": "https://i2.ytimg.com/vi/9_XPDAkD2ug/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
    "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
    "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
    "date": 1796395789000,
@@ -258,11 +265,25 @@
    "img": "https://i4.ytimg.com/vi/ktsfH8CWJP4/hqdefault.jpg"
   },
   {
-   "src": "yt-official",
-   "title": "[Day 1] FINAL FANTASY XIV FAN FESTIVAL 2026 in TOKYO",
-   "link": "https://www.youtube.com/watch?v=IUtPVmCtltY",
-   "date": 1793519283000,
-   "img": "https://i2.ytimg.com/vi/IUtPVmCtltY/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】一部ジョブの走るモーションを改修してほしい",
+   "link": "https://ff14hikasensokuhou.com/e/29987",
+   "date": 1796853604000,
+   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201707051318066c4.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "今までで一番時間溶かした神ゲー挙げてけｗｗｗｗｗ",
+   "link": "https://ff14hikasensokuhou.com/e/29986",
+   "date": 1796817656000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_tetsuya_man.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】シールロックはリス管理が重要？湧き待ちや防衛を重視する意見",
+   "link": "https://ff14hikasensokuhou.com/e/29985",
+   "date": 1796806858000,
+   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180506234609a12.jpg"
   },
   {
    "src": "hikasen",
@@ -454,25 +475,11 @@
    "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】歴代の零式1層で一番グダったのはどこ？",
-   "link": "https://ff14hikasensokuhou.com/e/29957",
-   "date": 1796378426000,
-   "img": "https://blog-imgs-151.fc2.com/f/f/1/ff14hikasensokuhou/20220901184735f01s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】1タゲや◎タゲが乱立するフロントライン、味方のマーカー指定がバラバラすぎる",
-   "link": "https://ff14hikasensokuhou.com/e/29956",
-   "date": 1796367649000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】IDはレベルシンクでスキル使えなくするのをやめてほしい",
-   "link": "https://ff14hikasensokuhou.com/e/29955",
-   "date": 1796360427000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715122858c83.jpg"
+   "src": "yan",
+   "title": "【FF14】「メンテ多すぎ」→「ここ3ヶ月のメンテ回数は過去最高」「帰るころにはメンテ終わってるからいいけど2日分くらい無料にしてくれてもいいのよ」",
+   "link": "https://yan-flash.com/articles/too-many-maintenances-recently",
+   "date": 1796807005000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「14は時間と費用で見るとコスパ最強すぎる」→「ソシャゲと比べると勝てない気がする」「もうデイリーやウィークリーがあるゲーム自体嫌だ」",
    "link": "https://yan-flash.com/articles/ff14-cost-performance-vs-gacha-games",
    "date": 1795647879000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】機工士クエのメリジ男爵夫人は竜の血を飲んだのになぜすぐ人間に戻れた？「竜因子が無ければ竜化しない」「常習すると戻れなくなる」",
-   "link": "https://yan-flash.com/articles/machinist-quest-dragon-blood-transformation",
-   "date": 1795510957000,
    "img": ""
   }
  ]
