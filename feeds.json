@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796854633103,
+ "updatedAt": 1796899170387,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -10,8 +10,8 @@
    "count": 15
   },
   "hikasen": {
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 403"
   },
   "yan": {
    "ok": true,
@@ -19,6 +19,13 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "「星芒祭」12月17日（木）より開催！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/6b6cd310cc96f206f153e820323328eea4703eae",
+   "date": 1796889600000,
+   "img": "https://img.finalfantasyxiv.com/t/6b6cd310cc96f206f153e820323328eea4703eae.jpg?1796889520"
+  },
   {
    "src": "lodestone",
    "title": "「闘獣練ランキング」シーズン2開幕！",
@@ -153,13 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/7e1c4366a70f9070b2019984e78988a177a1853a.png?1794820621"
   },
   {
-   "src": "lodestone",
-   "title": "オプションアイテムが追加されます！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/96473881ef22337b8ed49ab99b3131698159d590",
-   "date": 1794812460000,
-   "img": "https://img.finalfantasyxiv.com/t/96473881ef22337b8ed49ab99b3131698159d590.png?1794812678"
-  },
-  {
    "src": "yt-official",
    "title": "Duty Commenced - North American Community Team Stream (December 2026)",
    "link": "https://www.youtube.com/watch?v=9_XPDAkD2ug",
@@ -263,216 +263,6 @@
    "link": "https://www.youtube.com/watch?v=ktsfH8CWJP4",
    "date": 1793528863000,
    "img": "https://i4.ytimg.com/vi/ktsfH8CWJP4/hqdefault.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】一部ジョブの走るモーションを改修してほしい",
-   "link": "https://ff14hikasensokuhou.com/e/29987",
-   "date": 1796853604000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201707051318066c4.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "今までで一番時間溶かした神ゲー挙げてけｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29986",
-   "date": 1796817656000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_tetsuya_man.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】シールロックはリス管理が重要？湧き待ちや防衛を重視する意見",
-   "link": "https://ff14hikasensokuhou.com/e/29985",
-   "date": 1796806858000,
-   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180506234609a12.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】初心者にメインクエ以外は進めなくていいって言うやつｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29984",
-   "date": 1796796019000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】闘獣練ランキングでランクインした人ってシーズン2も参加するの？",
-   "link": "https://ff14hikasensokuhou.com/e/29983",
-   "date": 1796785256000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/202603132117056a2s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】「〇〇は××相当」←これ",
-   "link": "https://ff14hikasensokuhou.com/e/29982",
-   "date": 1796774719000,
-   "img": "https://blog-imgs-151.fc2.com/f/f/1/ff14hikasensokuhou/20220903013937cca.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "ゲームって一人でやると続かないよな",
-   "link": "https://ff14hikasensokuhou.com/e/29981",
-   "date": 1796725200000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260408082539b5d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインの勝率ってジョブによって変わるの？",
-   "link": "https://ff14hikasensokuhou.com/e/29980",
-   "date": 1796713225000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】宝物庫って戦士ならソロ攻略できるの？",
-   "link": "https://ff14hikasensokuhou.com/e/29978",
-   "date": 1796702413000,
-   "img": "https://blog-imgs-130.fc2.com/f/f/1/ff14hikasensokuhou/20190919221831bb5.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】三大地雷募集ワードｗｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29979",
-   "date": 1796691609000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】「Manaは他よりマシだった」は本当？フロントラインのDC統合前を巡って論争に",
-   "link": "https://ff14hikasensokuhou.com/e/29977",
-   "date": 1796680819000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715235818ecc.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】ベンチマークが配信されたわけだが",
-   "link": "https://ff14hikasensokuhou.com/e/29976",
-   "date": 1796652043000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "ワイ、ネトゲでもぼっちなのかよ…",
-   "link": "https://ff14hikasensokuhou.com/e/29975",
-   "date": 1796641200000,
-   "img": "https://blog-imgs-202.fc2.com/f/f/1/ff14hikasensokuhou/20170506164201641.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】FLで与ダメ上位なのに勝てないのはなぜ？タンクの立ち回りを巡ってアドバイスが集まる",
-   "link": "https://ff14hikasensokuhou.com/e/29974",
-   "date": 1796630411000,
-   "img": "https://blog-imgs-119.fc2.com/f/f/1/ff14hikasensokuhou/201807261413112a2.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】麻雀を推しているのにゲーム部分は昔のまま？ドマ式麻雀の機能不足が気になる",
-   "link": "https://ff14hikasensokuhou.com/e/29973",
-   "date": 1796620454000,
-   "img": "https://blog-imgs-123.fc2.com/f/f/1/ff14hikasensokuhou/20190107090916a0a.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】レインボーゴーレムに乗れば羨ましがられる？苦労して取った報酬の見せ場問題",
-   "link": "https://ff14hikasensokuhou.com/e/29972",
-   "date": 1796611199000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインで高揚付かないタンクって何が原因なの？",
-   "link": "https://ff14hikasensokuhou.com/e/29971",
-   "date": 1796594425000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】RTX 5090が100万円超え！？今のPC価格が高すぎてゲーミングPCを組む気になれないプレイヤーたち",
-   "link": "https://ff14hikasensokuhou.com/e/29970",
-   "date": 1796554810000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/201607082051260f7.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】せっかくキャラクリが進化しても自キャラを見る機会がない？戦闘中の演出にも要望",
-   "link": "https://ff14hikasensokuhou.com/e/29969",
-   "date": 1796544012000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】IDが長すぎて周回が苦痛？「一周するのに時間がかかりすぎ」と不満の声",
-   "link": "https://ff14hikasensokuhou.com/e/29968",
-   "date": 1796536835000,
-   "img": "https://blog-imgs-119.fc2.com/f/f/1/ff14hikasensokuhou/20180920153944348.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】？？？「侍がコランダム使ってた！チートだ！」【フロントライン】",
-   "link": "https://ff14hikasensokuhou.com/e/29967",
-   "date": 1796527815000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】どのコンテンツでも即戦闘開始してくれるタンクｗｗｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29966",
-   "date": 1796521890000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161106183827829.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインで勝率を上げるにはどうしたらいいの？",
-   "link": "https://ff14hikasensokuhou.com/e/29965",
-   "date": 1796479215000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】8.0以降も幻討滅戦は実装されるのか",
-   "link": "https://ff14hikasensokuhou.com/e/29964",
-   "date": 1796468408000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20161007232733efe.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】暁月零式の装備って全体的に人気あるよな",
-   "link": "https://ff14hikasensokuhou.com/e/29963",
-   "date": 1796457603000,
-   "img": "https://blog-imgs-151.fc2.com/f/f/1/ff14hikasensokuhou/20221016133007d13s.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】？？？「IDのボス部屋ですぐにタゲを取ってくれないタンクさんはどういう了見なんですか？」",
-   "link": "https://ff14hikasensokuhou.com/e/29962",
-   "date": 1796446840000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/201609172322314d8.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】キャラクリの幅が広がりそう？PLLみてどう思った？",
-   "link": "https://ff14hikasensokuhou.com/e/29961",
-   "date": 1796439604000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】ヒドゥンゴージもテコ入れしてほしい",
-   "link": "https://ff14hikasensokuhou.com/e/29960",
-   "date": 1796429482000,
-   "img": "https://blog-imgs-126.fc2.com/f/f/1/ff14hikasensokuhou/2019031217164321b.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】ついにキャラクリがフルカラーに対応するわけだが",
-   "link": "https://ff14hikasensokuhou.com/e/29959",
-   "date": 1796387878000,
-   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/202612042136342e1s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】白銀のワンダラーの「ベンチマークトレーラー」が公開！ベンチマークは12月7日に公開！",
-   "link": "https://ff14hikasensokuhou.com/e/29958",
-   "date": 1796382556000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
   },
   {
    "src": "yan",
