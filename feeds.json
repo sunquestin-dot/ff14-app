@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796962303948,
+ "updatedAt": 1797023669616,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -168,6 +168,13 @@
   },
   {
    "src": "yt-official",
+   "title": "FINAL FANTASY XIV at FAN FESTIVAL 2026 in TOKYO",
+   "link": "https://www.youtube.com/watch?v=aw8tOdXcgVI",
+   "date": 1796633636000,
+   "img": "https://i2.ytimg.com/vi/aw8tOdXcgVI/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
    "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
    "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
    "date": 1796395789000,
@@ -258,11 +265,25 @@
    "img": "https://i3.ytimg.com/vi/ZN5682sEIrY/hqdefault.jpg"
   },
   {
-   "src": "yt-official",
-   "title": "THE PRIMALS - \"Open Sky - The Theme from Dawntrail\" | Fan Festival 2026 in Tokyo",
-   "link": "https://www.youtube.com/watch?v=ktsfH8CWJP4",
-   "date": 1793528863000,
-   "img": "https://i4.ytimg.com/vi/ktsfH8CWJP4/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】暗黒騎士は連続攻撃に弱い？ブラックナイトの仕様を見直してほしいとの意見",
+   "link": "https://ff14hikasensokuhou.com/e/29998",
+   "date": 1796994000000,
+   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201711211805245d2.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】最近のウォーコー・チーテ、どうにもならない試合が多すぎる・・・",
+   "link": "https://ff14hikasensokuhou.com/e/29997",
+   "date": 1796983247000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】公式でDPSメーターを絶対に入れない理由何？",
+   "link": "https://ff14hikasensokuhou.com/e/29996",
+   "date": 1796972442000,
+   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161211000814ec2.jpg"
   },
   {
    "src": "hikasen",
@@ -454,25 +475,11 @@
    "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】IDが長すぎて周回が苦痛？「一周するのに時間がかかりすぎ」と不満の声",
-   "link": "https://ff14hikasensokuhou.com/e/29968",
-   "date": 1796536835000,
-   "img": "https://blog-imgs-119.fc2.com/f/f/1/ff14hikasensokuhou/20180920153944348.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】？？？「侍がコランダム使ってた！チートだ！」【フロントライン】",
-   "link": "https://ff14hikasensokuhou.com/e/29967",
-   "date": 1796527815000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】どのコンテンツでも即戦闘開始してくれるタンクｗｗｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29966",
-   "date": 1796521890000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161106183827829.png"
+   "src": "yan",
+   "title": "【FF14】FL「このゲーム性でdotばら撒きってどう考えても強いけど回復の手軽さが向かい風か」→「戦わない奴だけ殺す毒w」「現状は話にならん弱さ」",
+   "link": "https://yan-flash.com/articles/frontline-dot-scholar-poison",
+   "date": 1796979878000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】若葉詩人「IDのボス戦でずっとヘイト4位…回しが甘い？ヒラのせい？」→「ヘイトで火力は測れない」「90シンク木人で確かめてみて」",
    "link": "https://yan-flash.com/articles/bard-beginner-enmity-rank-dungeon",
    "date": 1795993229000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「忍者は集団戦だとめちゃ弱くない？」→「上級者向けであって弱いわけではない」「リーパーが初心者向けとか言ってるまとめがあるけど絶対違う」",
-   "link": "https://yan-flash.com/articles/frontline-ninja-reaper-beginner",
-   "date": 1795683612000,
    "img": ""
   }
  ]
