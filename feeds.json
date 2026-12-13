@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797131326293,
+ "updatedAt": 1797185685982,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -10,8 +10,8 @@
    "count": 15
   },
   "hikasen": {
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 403"
   },
   "yan": {
    "ok": true,
@@ -265,214 +265,11 @@
    "img": "https://i3.ytimg.com/vi/ZN5682sEIrY/hqdefault.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】IDの宝箱ってどうしてる？",
-   "link": "https://ff14hikasensokuhou.com/e/30003",
-   "date": 1797127228000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201707082318349e8.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "初めてゲームのオフ会に参加したんだけど",
-   "link": "https://ff14hikasensokuhou.com/e/30002",
-   "date": 1797071459000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/internet_offline_offkai.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】高難度のブラインド攻略に夢を見すぎ？予習なしでクリアする難しさを語るプレイヤーたち",
-   "link": "https://ff14hikasensokuhou.com/e/30001",
-   "date": 1797058853000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160930111523de6.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】ウォーコー・チーテの崖上から無意味な攻撃してるやつｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/30000",
-   "date": 1797048054000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】IDのまとめ進行はタンクとヒーラーの判断次第？DPSが口を出すべきではないとの声も",
-   "link": "https://ff14hikasensokuhou.com/e/29999",
-   "date": 1797037921000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715122858c83.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】暗黒騎士は連続攻撃に弱い？ブラックナイトの仕様を見直してほしいとの意見",
-   "link": "https://ff14hikasensokuhou.com/e/29998",
-   "date": 1796994000000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201711211805245d2.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】最近のウォーコー・チーテ、どうにもならない試合が多すぎる・・・",
-   "link": "https://ff14hikasensokuhou.com/e/29997",
-   "date": 1796983247000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】公式でDPSメーターを絶対に入れない理由何？",
-   "link": "https://ff14hikasensokuhou.com/e/29996",
-   "date": 1796972442000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161211000814ec2.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "好きだった「ゲームの隠し要素」ってなに？",
-   "link": "https://ff14hikasensokuhou.com/e/29995",
-   "date": 1796961655000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】闘獣練ランキングの報酬でもらえる「トルマリンゴーレム」に乗ってる人見かける？",
-   "link": "https://ff14hikasensokuhou.com/e/29994",
-   "date": 1796950835000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】？？？「移動系スキルで逃げてる奴を見ると哀れみを感じる」【フロントライン】",
-   "link": "https://ff14hikasensokuhou.com/e/29993",
-   "date": 1796940034000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】潜水艦はランク100からが本番？145までの長すぎる育成に悲鳴",
-   "link": "https://ff14hikasensokuhou.com/e/29992",
-   "date": 1796907648000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/2019102212081308b.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】エヴォルヴとリボーン、両方のバランスを取れるのか？8.0の新システムに不安の声も",
-   "link": "https://ff14hikasensokuhou.com/e/29991",
-   "date": 1796896837000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425061838fdbs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "「これ、ただのゲームプレイ時間稼ぎだろ」って思う要素",
-   "link": "https://ff14hikasensokuhou.com/e/29990",
-   "date": 1796886049000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_gamen.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインは本当に近接が多ければ勝てるのか",
-   "link": "https://ff14hikasensokuhou.com/e/29988",
-   "date": 1796875221000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】地図PTの理解者のみが通じる暗号が分からないって愚痴",
-   "link": "https://ff14hikasensokuhou.com/e/29989",
-   "date": 1796864440000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/201609221424279ba.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】一部ジョブの走るモーションを改修してほしい",
-   "link": "https://ff14hikasensokuhou.com/e/29987",
-   "date": 1796853604000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201707051318066c4.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "今までで一番時間溶かした神ゲー挙げてけｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29986",
-   "date": 1796817656000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_tetsuya_man.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】シールロックはリス管理が重要？湧き待ちや防衛を重視する意見",
-   "link": "https://ff14hikasensokuhou.com/e/29985",
-   "date": 1796806858000,
-   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180506234609a12.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】初心者にメインクエ以外は進めなくていいって言うやつｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29984",
-   "date": 1796796019000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】闘獣練ランキングでランクインした人ってシーズン2も参加するの？",
-   "link": "https://ff14hikasensokuhou.com/e/29983",
-   "date": 1796785256000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/202603132117056a2s.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】「〇〇は××相当」←これ",
-   "link": "https://ff14hikasensokuhou.com/e/29982",
-   "date": 1796774719000,
-   "img": "https://blog-imgs-151.fc2.com/f/f/1/ff14hikasensokuhou/20220903013937cca.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "ゲームって一人でやると続かないよな",
-   "link": "https://ff14hikasensokuhou.com/e/29981",
-   "date": 1796725200000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260408082539b5d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインの勝率ってジョブによって変わるの？",
-   "link": "https://ff14hikasensokuhou.com/e/29980",
-   "date": 1796713225000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】宝物庫って戦士ならソロ攻略できるの？",
-   "link": "https://ff14hikasensokuhou.com/e/29978",
-   "date": 1796702413000,
-   "img": "https://blog-imgs-130.fc2.com/f/f/1/ff14hikasensokuhou/20190919221831bb5.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】三大地雷募集ワードｗｗｗｗｗｗ",
-   "link": "https://ff14hikasensokuhou.com/e/29979",
-   "date": 1796691609000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】「Manaは他よりマシだった」は本当？フロントラインのDC統合前を巡って論争に",
-   "link": "https://ff14hikasensokuhou.com/e/29977",
-   "date": 1796680819000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715235818ecc.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】ベンチマークが配信されたわけだが",
-   "link": "https://ff14hikasensokuhou.com/e/29976",
-   "date": 1796652043000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "ワイ、ネトゲでもぼっちなのかよ…",
-   "link": "https://ff14hikasensokuhou.com/e/29975",
-   "date": 1796641200000,
-   "img": "https://blog-imgs-202.fc2.com/f/f/1/ff14hikasensokuhou/20170506164201641.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】FLで与ダメ上位なのに勝てないのはなぜ？タンクの立ち回りを巡ってアドバイスが集まる",
-   "link": "https://ff14hikasensokuhou.com/e/29974",
-   "date": 1796630411000,
-   "img": "https://blog-imgs-119.fc2.com/f/f/1/ff14hikasensokuhou/201807261413112a2.jpg"
+   "src": "yan",
+   "title": "【FF14】FL「インビン中のナイトを一発だけ殴って与ダメ0でも結果的にそのナイトがダウンしたらアシストつくのかな？」→「なりますぅ」「利敵にも成り得る」",
+   "link": "https://yan-flash.com/articles/frontline-damage-calc-and-assists",
+   "date": 1797152544000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +472,6 @@
    "title": "【FF14】黄金「魅力的なら獣人でもなんでもいいよ」→「ヒロインがトカゲでも同じように感じるか？」「グナースも部族クエやると好感度跳ね上がる」",
    "link": "https://yan-flash.com/articles/dawntrail-beast-tribe-heroine-visual-debate",
    "date": 1796029259000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】73歳のヒカセン・ぽこちぃーさんが絶アレキサンダーをクリア→「いくつになっても挑戦！」「うちの母ちゃん絶対無理ｗ」台湾からも祝福",
-   "link": "https://yan-flash.com/articles/73-year-old-hikasen-clears-tea",
-   "date": 1796018453000,
    "img": ""
   }
  ]
