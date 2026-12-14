@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797185685982,
+ "updatedAt": 1797235713537,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -161,6 +161,27 @@
   },
   {
    "src": "yt-official",
+   "title": "基調講演まとめ - FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14  #白銀のワンダラー",
+   "link": "https://www.youtube.com/shorts/oidSBAlY93I",
+   "date": 1797232258000,
+   "img": "https://i4.ytimg.com/vi/oidSBAlY93I/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "基調講演 - Keynote｜FINAL FANTASY XIV Fan Festival 2026 in TOKYO",
+   "link": "https://www.youtube.com/watch?v=5h6NM1ubp7E",
+   "date": 1797232223000,
+   "img": "https://i2.ytimg.com/vi/5h6NM1ubp7E/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "基調講演まとめ - FINAL FANTASY XIV Fan Festival 2026 in Tokyo",
+   "link": "https://www.youtube.com/watch?v=tipAVI2SSkw",
+   "date": 1797232189000,
+   "img": "https://i1.ytimg.com/vi/tipAVI2SSkw/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
    "title": "FINAL FANTASY XIV at FAN FESTIVAL 2026 in TOKYO",
    "link": "https://www.youtube.com/watch?v=aw8tOdXcgVI",
    "date": 1797073211000,
@@ -242,27 +263,6 @@
    "link": "https://www.youtube.com/watch?v=aEKCEhJOT3w",
    "date": 1794217381000,
    "img": "https://i2.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "【ハイライト：セミファイナル2対戦目】クリスタルコンフリクト リージョンチャンピオンシップ 2026 Japan Powered by Logicool G",
-   "link": "https://www.youtube.com/watch?v=lAHaDmjK8cs",
-   "date": 1794217381000,
-   "img": "https://i1.ytimg.com/vi/lAHaDmjK8cs/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "【ハイライト：ファイナル】クリスタルコンフリクト リージョンチャンピオンシップ 2026 Japan Powered by Logicool G",
-   "link": "https://www.youtube.com/watch?v=v066mGOY8Tg",
-   "date": 1794217381000,
-   "img": "https://i3.ytimg.com/vi/v066mGOY8Tg/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "[Day 2] FINAL FANTASY XIV FAN FESTIVAL 2026 in TOKYO",
-   "link": "https://www.youtube.com/watch?v=ZN5682sEIrY",
-   "date": 1793529325000,
-   "img": "https://i3.ytimg.com/vi/ZN5682sEIrY/hqdefault.jpg"
   },
   {
    "src": "yan",
