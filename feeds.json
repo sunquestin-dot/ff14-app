@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797235713537,
+ "updatedAt": 1797312596829,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,20 @@
   },
   {
    "src": "yan",
+   "title": "【FF14】「解除零式のヘルプで入った時にガチで予習すらしない人が混じってるのキツすぎる」→「lv80より前はたぶん予習要らないのかなあ」「人数とジョブ構成による」",
+   "link": "https://yan-flash.com/articles/unlock-savage-help-no-prep",
+   "date": 1797303895000,
+   "img": ""
+  },
+  {
+   "src": "yan",
+   "title": "【FF14】「年取ったからかもしれないが、フレンド関係に疲れてきた。」→「（この時間で〇〇やりたかったな）はめっちゃわかる」「別キャラ作って遊んでるよ」",
+   "link": "https://yan-flash.com/articles/tired-of-friend-relationships",
+   "date": 1797289479000,
+   "img": ""
+  },
+  {
+   "src": "yan",
    "title": "【FF14】FL「インビン中のナイトを一発だけ殴って与ダメ0でも結果的にそのナイトがダウンしたらアシストつくのかな？」→「なりますぅ」「利敵にも成り得る」",
    "link": "https://yan-flash.com/articles/frontline-damage-calc-and-assists",
    "date": 1797152544000,
@@ -458,20 +472,6 @@
    "title": "【FF14】FL「与ダメもアシストも1ページ目なのに勝率が上がらない」→「9割方は運」「1000戦やって30%は実力だと思う」「運ゲーでも期待値は上げられる」",
    "link": "https://yan-flash.com/articles/frontline-win-rate-luck-or-skill",
    "date": 1796079701000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「絶アレキでアクティブ3%のヒラって、97%は散歩してるってこと？」→「過去絶はDPSチェックが存在しないと言われる」",
-   "link": "https://yan-flash.com/articles/tea-healer-active-3-percent",
-   "date": 1796036464000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】黄金「魅力的なら獣人でもなんでもいいよ」→「ヒロインがトカゲでも同じように感じるか？」「グナースも部族クエやると好感度跳ね上がる」",
-   "link": "https://yan-flash.com/articles/dawntrail-beast-tribe-heroine-visual-debate",
-   "date": 1796029259000,
    "img": ""
   }
  ]
