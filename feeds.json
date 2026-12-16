@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797384541469,
+ "updatedAt": 1797425427303,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -19,6 +19,13 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "横浜・みなとみらいで先行販売中のオフィシャルグッズがe-STOREで予約開始！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/d000e444e36ab09ec538dd67b46635df0a43ae5a",
+   "date": 1797386400000,
+   "img": "https://img.finalfantasyxiv.com/t/d000e444e36ab09ec538dd67b46635df0a43ae5a.jpg?1797386757"
+  },
   {
    "src": "lodestone",
    "title": "マウント「筋斗雲」が当たる！Xフォロー＆RPキャンペーン 第3弾実施！",
@@ -153,13 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/4e00056d4ec4d881f2c2308743c693b9f0d82d84.jpg?1795080511"
   },
   {
-   "src": "lodestone",
-   "title": "マウント「初代でぶチョコボ」が当たる！Xフォロー＆RPキャンペーン 第1弾実施！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/fe7427cabf032048c807a9376f34111b72efe8e8",
-   "date": 1794906000000,
-   "img": "https://img.finalfantasyxiv.com/t/fe7427cabf032048c807a9376f34111b72efe8e8.png?1794905877"
-  },
-  {
    "src": "yt-official",
    "title": "基調講演まとめ - FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14  #白銀のワンダラー",
    "link": "https://www.youtube.com/shorts/oidSBAlY93I",
@@ -263,6 +263,27 @@
    "link": "https://www.youtube.com/watch?v=aEKCEhJOT3w",
    "date": 1794217381000,
    "img": "https://i2.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】若葉「善王モグル・モグXII世ってコンサポで行けないの！？」",
+   "link": "https://ff14hikasensokuhou.com/e/30021",
+   "date": 1797415257000,
+   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/2016122817553346c.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】4人IDのヒーラーは結局どれが強いの？",
+   "link": "https://ff14hikasensokuhou.com/e/30022",
+   "date": 1797404405000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160802181007e08.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】FLでBOTらしきキャラクターが増えている？",
+   "link": "https://ff14hikasensokuhou.com/e/30020",
+   "date": 1797393608000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
   },
   {
    "src": "hikasen",
@@ -454,25 +475,18 @@
    "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】潜水艦はランク100からが本番？145までの長すぎる育成に悲鳴",
-   "link": "https://ff14hikasensokuhou.com/e/29992",
-   "date": 1796907648000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/2019102212081308b.png"
+   "src": "yan",
+   "title": "【FF14】「白銀のベンチマークやってないけどどうだった？」「皆予約した？」→「いつも期待してないけど予約は買ったよ」「文句言う割にはしっかり予約してる奴w」",
+   "link": "https://yan-flash.com/articles/silver-wanderer-preorder-or-not",
+   "date": 1797411705000,
+   "img": ""
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】エヴォルヴとリボーン、両方のバランスを取れるのか？8.0の新システムに不安の声も",
-   "link": "https://ff14hikasensokuhou.com/e/29991",
-   "date": 1796896837000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425061838fdbs.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "「これ、ただのゲームプレイ時間稼ぎだろ」って思う要素",
-   "link": "https://ff14hikasensokuhou.com/e/29990",
-   "date": 1796886049000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_gamen.png"
+   "src": "yan",
+   "title": "【FF14】FL「賢者のLBて外からの攻撃無効？らしいけど、侍の斬鉄とかは」→「突進系は基本効かないと思っておけばOK」「エフェクトってただの演出だから」",
+   "link": "https://yan-flash.com/articles/frontline-sage-lb-vs-zantetsuken",
+   "date": 1797390079000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -668,20 +682,6 @@
    "title": "【FF14】「ガレマール帝国はなんやったんや、ほぼナレーションで滅びた」→「帝国いらんいらん言われまくってた」「帝国は漆黒で戦う機会を完全に逃した」",
    "link": "https://yan-flash.com/articles/garlean-empire-ending-story",
    "date": 1796202224000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「ヴァイパーの蛇鱗術ってどこで使うの？」→「ブラバス蛇鱗蛇行をループするとマジタンク」「ヴのノリで戦士出すと光の速さで蒸発」",
-   "link": "https://yan-flash.com/articles/frontline-viper-when-to-use-defense",
-   "date": 1796180605000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「間を空けてもギミックって覚えてられる？」→「気合い入れて予習したのは数年前のでも覚えてる」「過去絶は自分の録画みてもギミック思い出せない自信がある」",
-   "link": "https://yan-flash.com/articles/remembering-raid-mechanics-after-a-break",
-   "date": 1796166185000,
    "img": ""
   }
  ]
