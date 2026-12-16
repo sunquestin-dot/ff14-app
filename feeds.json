@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797312596829,
+ "updatedAt": 1797384541469,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -10,8 +10,8 @@
    "count": 15
   },
   "hikasen": {
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 30
   },
   "yan": {
    "ok": true,
@@ -19,6 +19,27 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "マウント「筋斗雲」が当たる！Xフォロー＆RPキャンペーン 第3弾実施！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/3714e7cc9f2cef3b12f90e2239882924a45148be",
+   "date": 1797325200000,
+   "img": "https://img.finalfantasyxiv.com/t/3714e7cc9f2cef3b12f90e2239882924a45148be.png?1797324629"
+  },
+  {
+   "src": "lodestone",
+   "title": "「FINAL FANTASY XIV GOODS SHOP AKIHABARA 」で、1stアニバーサリーキャンペーン開催！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/8bea9d3f78ca63ba1c624279300430e1f03cfbc4",
+   "date": 1797323400000,
+   "img": "https://img.finalfantasyxiv.com/t/8bea9d3f78ca63ba1c624279300430e1f03cfbc4.jpg?1797323577"
+  },
+  {
+   "src": "lodestone",
+   "title": "「黄金のレガシー」公式画集 第2弾 本日発売！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/b402f58fcf09017f6eb4d8f74a4701cef44be9f6",
+   "date": 1797321600000,
+   "img": "https://img.finalfantasyxiv.com/t/b402f58fcf09017f6eb4d8f74a4701cef44be9f6.png?1797321951"
+  },
   {
    "src": "lodestone",
    "title": "「星芒祭」12月17日（木）より開催！",
@@ -139,27 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/fe7427cabf032048c807a9376f34111b72efe8e8.png?1794905877"
   },
   {
-   "src": "lodestone",
-   "title": "闘獣練ランキング「シーズン1」は12月1日（火）13:59頃まで＆「シーズン2」開始日決定！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/59e4b306e8d668117aa078ae14768bb4b89ada9a",
-   "date": 1794902400000,
-   "img": "https://img.finalfantasyxiv.com/t/59e4b306e8d668117aa078ae14768bb4b89ada9a.jpg?1794902463"
-  },
-  {
-   "src": "lodestone",
-   "title": "第65回FFXIVプロデューサーレター：「白銀のワンダラーへの冒険準備キャンペーン」について",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/a063e78ef6679960efafe09001200eebbb2173b7",
-   "date": 1794816060000,
-   "img": "https://img.finalfantasyxiv.com/t/a063e78ef6679960efafe09001200eebbb2173b7.png?1794817327"
-  },
-  {
-   "src": "lodestone",
-   "title": "『白銀のワンダラー』への冒険準備キャンペーン開催！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/7e1c4366a70f9070b2019984e78988a177a1853a",
-   "date": 1794816000000,
-   "img": "https://img.finalfantasyxiv.com/t/7e1c4366a70f9070b2019984e78988a177a1853a.png?1794820621"
-  },
-  {
    "src": "yt-official",
    "title": "基調講演まとめ - FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14  #白銀のワンダラー",
    "link": "https://www.youtube.com/shorts/oidSBAlY93I",
@@ -263,6 +263,230 @@
    "link": "https://www.youtube.com/watch?v=aEKCEhJOT3w",
    "date": 1794217381000,
    "img": "https://i2.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "「ノートパソコンでゲーム」←これ",
+   "link": "https://ff14hikasensokuhou.com/e/30019",
+   "date": 1797382835000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_gamens.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】零式はタンクとヒーラーが余りやすい？結局どのロールが不足するのか",
+   "link": "https://ff14hikasensokuhou.com/e/30018",
+   "date": 1797372005000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】今モブハントやる人って何が目的なの？",
+   "link": "https://ff14hikasensokuhou.com/e/30016",
+   "date": 1797339616000,
+   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160705083923984.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】コンパニオンアプリからゲーム内のPT募集が見れるように！",
+   "link": "https://ff14hikasensokuhou.com/e/30017",
+   "date": 1797327402000,
+   "img": "https://blog-imgs-119.fc2.com/f/f/1/ff14hikasensokuhou/20180731104136756.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】PvPのシリーズ報酬は人口を増やすという意味では効果あったよな",
+   "link": "https://ff14hikasensokuhou.com/e/30015",
+   "date": 1797307236000,
+   "img": "https://blog-imgs-151.fc2.com/f/f/1/ff14hikasensokuhou/20220416001812d0b.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "なぜゲームはどんどん簡単になっていくのか",
+   "link": "https://ff14hikasensokuhou.com/e/30013",
+   "date": 1797296421000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/202512101611052ea.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】白銀から零式の攻略環境が変わる？固定を組むメリットが薄れるとの声",
+   "link": "https://ff14hikasensokuhou.com/e/30014",
+   "date": 1797285657000,
+   "img": "https://blog-imgs-171.fc2.com/f/f/1/ff14hikasensokuhou/2024090314393641fs.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】白銀からアライアンスレイドが前半後半で分割されるわけだが",
+   "link": "https://ff14hikasensokuhou.com/e/30012",
+   "date": 1797242445000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "一番好きなゲームタイトルは？←これ答えられない自称ゲーマー多過ぎる",
+   "link": "https://ff14hikasensokuhou.com/e/30011",
+   "date": 1797231655000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】IDのロット周りに不満があるユーザーさん",
+   "link": "https://ff14hikasensokuhou.com/e/30010",
+   "date": 1797220829000,
+   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715122858c83.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】ワイのセキュリティトークン、ついにバッテリーが尽きそう",
+   "link": "https://ff14hikasensokuhou.com/e/30009",
+   "date": 1797210038000,
+   "img": "https://blog-imgs-161.fc2.com/f/f/1/ff14hikasensokuhou/2023050900363872a.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】連戦なのにHPもMPも回復しないのは普通？闘獣練の仕様を巡って意見が対立【魔獣使い】",
+   "link": "https://ff14hikasensokuhou.com/e/30008",
+   "date": 1797199205000,
+   "img": "https://blog-imgs-156.fc2.com/f/f/1/ff14hikasensokuhou/20260910201019760.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】北0点チャレンジを続けた結果、0点の陣営が1位にｗｗｗｗｗｗ【シールロック】",
+   "link": "https://ff14hikasensokuhou.com/e/30007",
+   "date": 1797170416000,
+   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715235818ecc.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】「課金していてもハウスに入らなければ撤去されます」←これ",
+   "link": "https://ff14hikasensokuhou.com/e/30006",
+   "date": 1797159603000,
+   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/201607032354119cc.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "ゲームは見るだけのコンテンツになりました",
+   "link": "https://ff14hikasensokuhou.com/e/30005",
+   "date": 1797148832000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】竜騎士は火力が高くても前線を維持できない？フロントラインで求められる役割とは",
+   "link": "https://ff14hikasensokuhou.com/e/30004",
+   "date": 1797138023000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】IDの宝箱ってどうしてる？",
+   "link": "https://ff14hikasensokuhou.com/e/30003",
+   "date": 1797127228000,
+   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201707082318349e8.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "初めてゲームのオフ会に参加したんだけど",
+   "link": "https://ff14hikasensokuhou.com/e/30002",
+   "date": 1797071459000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/internet_offline_offkai.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】高難度のブラインド攻略に夢を見すぎ？予習なしでクリアする難しさを語るプレイヤーたち",
+   "link": "https://ff14hikasensokuhou.com/e/30001",
+   "date": 1797058853000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160930111523de6.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】ウォーコー・チーテの崖上から無意味な攻撃してるやつｗｗｗｗｗ",
+   "link": "https://ff14hikasensokuhou.com/e/30000",
+   "date": 1797048054000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】IDのまとめ進行はタンクとヒーラーの判断次第？DPSが口を出すべきではないとの声も",
+   "link": "https://ff14hikasensokuhou.com/e/29999",
+   "date": 1797037921000,
+   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715122858c83.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】暗黒騎士は連続攻撃に弱い？ブラックナイトの仕様を見直してほしいとの意見",
+   "link": "https://ff14hikasensokuhou.com/e/29998",
+   "date": 1796994000000,
+   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201711211805245d2.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】最近のウォーコー・チーテ、どうにもならない試合が多すぎる・・・",
+   "link": "https://ff14hikasensokuhou.com/e/29997",
+   "date": 1796983247000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】公式でDPSメーターを絶対に入れない理由何？",
+   "link": "https://ff14hikasensokuhou.com/e/29996",
+   "date": 1796972442000,
+   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161211000814ec2.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "好きだった「ゲームの隠し要素」ってなに？",
+   "link": "https://ff14hikasensokuhou.com/e/29995",
+   "date": 1796961655000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】闘獣練ランキングの報酬でもらえる「トルマリンゴーレム」に乗ってる人見かける？",
+   "link": "https://ff14hikasensokuhou.com/e/29994",
+   "date": 1796950835000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】？？？「移動系スキルで逃げてる奴を見ると哀れみを感じる」【フロントライン】",
+   "link": "https://ff14hikasensokuhou.com/e/29993",
+   "date": 1796940034000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】潜水艦はランク100からが本番？145までの長すぎる育成に悲鳴",
+   "link": "https://ff14hikasensokuhou.com/e/29992",
+   "date": 1796907648000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/2019102212081308b.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】エヴォルヴとリボーン、両方のバランスを取れるのか？8.0の新システムに不安の声も",
+   "link": "https://ff14hikasensokuhou.com/e/29991",
+   "date": 1796896837000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425061838fdbs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "「これ、ただのゲームプレイ時間稼ぎだろ」って思う要素",
+   "link": "https://ff14hikasensokuhou.com/e/29990",
+   "date": 1796886049000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_gamen.png"
+  },
+  {
+   "src": "yan",
+   "title": "【FF14】「この半年で101キロから71キロまで減らしたんや」→「すげー　尊敬するわ」「あー！ダダルマーか守護騎士みたいな体になりてぇなあ！」",
+   "link": "https://yan-flash.com/articles/diet-101kg-to-71kg-loose-skin",
+   "date": 1797375663000,
+   "img": ""
+  },
+  {
+   "src": "yan",
+   "title": "【FF14】黄金「カリュクスがあんまり天才に見えない」→「天才ぶりが伝わるシーンも特になかったしな」「システムの創始者だからできます、種も仕掛けもありません」",
+   "link": "https://yan-flash.com/articles/dawntrail-calyx-not-a-genius",
+   "date": 1797325217000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -458,20 +682,6 @@
    "title": "【FF14】「間を空けてもギミックって覚えてられる？」→「気合い入れて予習したのは数年前のでも覚えてる」「過去絶は自分の録画みてもギミック思い出せない自信がある」",
    "link": "https://yan-flash.com/articles/remembering-raid-mechanics-after-a-break",
    "date": 1796166185000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】黄金「説明不足で意図が伝わらなかったって言い訳、意味分からん」→「言わなくていいことはベラベラ喋るのに」「何に繋がる描写だったのか分からないシーンが多すぎる」",
-   "link": "https://yan-flash.com/articles/dawntrail-story-lack-of-explanation",
-   "date": 1796094119000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「与ダメもアシストも1ページ目なのに勝率が上がらない」→「9割方は運」「1000戦やって30%は実力だと思う」「運ゲーでも期待値は上げられる」",
-   "link": "https://yan-flash.com/articles/frontline-win-rate-luck-or-skill",
-   "date": 1796079701000,
    "img": ""
   }
  ]
