@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797456766506,
+ "updatedAt": 1797473083573,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -161,6 +161,13 @@
   },
   {
    "src": "yt-official",
+   "title": "Duty Commenced - North American Community Team Stream (December 2026)",
+   "link": "https://www.youtube.com/watch?v=9_XPDAkD2ug",
+   "date": 1797469668000,
+   "img": "https://i2.ytimg.com/vi/9_XPDAkD2ug/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
    "title": "基調講演まとめ - FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14  #白銀のワンダラー",
    "link": "https://www.youtube.com/shorts/oidSBAlY93I",
    "date": 1797232258000,
@@ -186,13 +193,6 @@
    "link": "https://www.youtube.com/watch?v=aw8tOdXcgVI",
    "date": 1797073211000,
    "img": "https://i2.ytimg.com/vi/aw8tOdXcgVI/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "Duty Commenced - North American Community Team Stream (December 2026)",
-   "link": "https://www.youtube.com/watch?v=9_XPDAkD2ug",
-   "date": 1796777025000,
-   "img": "https://i2.ytimg.com/vi/9_XPDAkD2ug/hqdefault.jpg"
   },
   {
    "src": "yt-official",
@@ -263,6 +263,13 @@
    "link": "https://www.youtube.com/watch?v=aEKCEhJOT3w",
    "date": 1794217381000,
    "img": "https://i2.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】広大な世界を冒険できると思ったらIDで終了？フィールド探索への期待と現実",
+   "link": "https://ff14hikasensokuhou.com/e/30024",
+   "date": 1797458440000,
+   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
   },
   {
    "src": "hikasen",
@@ -468,11 +475,11 @@
    "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】闘獣練ランキングの報酬でもらえる「トルマリンゴーレム」に乗ってる人見かける？",
-   "link": "https://ff14hikasensokuhou.com/e/29994",
-   "date": 1796950835000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20240107112228e41s.png"
+   "src": "yan",
+   "title": "【FF14】「そろそろ本格的にサ終の始まりかね」→「FF11ですらアップデート続いてるのに」「便利になる=サ終準備なら、世の中の大抵のオンゲがサ終準備してるな。」",
+   "link": "https://yan-flash.com/articles/easier-ff14-means-end-of-service",
+   "date": 1797462157000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】黄金「続き物だから〜新生みたいなものだから〜って言うけど」→「新生の方が明確にクソいよ」「紅蓮はゴールがブレなかった、黄金は目的が二転三転」",
    "link": "https://yan-flash.com/articles/dawntrail-vs-arr-story-comparison",
    "date": 1796252665000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「ガレマール帝国はなんやったんや、ほぼナレーションで滅びた」→「帝国いらんいらん言われまくってた」「帝国は漆黒で戦う機会を完全に逃した」",
-   "link": "https://yan-flash.com/articles/garlean-empire-ending-story",
-   "date": 1796202224000,
    "img": ""
   }
  ]
