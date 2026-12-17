@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797473083573,
+ "updatedAt": 1797497026581,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -19,6 +19,13 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "オプションアイテム追加＆期間限定セール スタート！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/9616a7a06366d9bc77096c776e672f4caa2c4e94",
+   "date": 1797490800000,
+   "img": "https://img.finalfantasyxiv.com/t/9616a7a06366d9bc77096c776e672f4caa2c4e94.png?1797490929"
+  },
   {
    "src": "lodestone",
    "title": "横浜・みなとみらいで先行販売中のオフィシャルグッズがe-STOREで予約開始！",
@@ -153,13 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/85f352555049bfbbd093660ade93c01fc572d1f8.jpg?1795147113"
   },
   {
-   "src": "lodestone",
-   "title": "ファンフェスお土産セットなどのグッズが登場＆アルカディアくじ再販売決定！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/4e00056d4ec4d881f2c2308743c693b9f0d82d84",
-   "date": 1795080600000,
-   "img": "https://img.finalfantasyxiv.com/t/4e00056d4ec4d881f2c2308743c693b9f0d82d84.jpg?1795080511"
-  },
-  {
    "src": "yt-official",
    "title": "Duty Commenced - North American Community Team Stream (December 2026)",
    "link": "https://www.youtube.com/watch?v=9_XPDAkD2ug",
@@ -263,6 +263,27 @@
    "link": "https://www.youtube.com/watch?v=aEKCEhJOT3w",
    "date": 1794217381000,
    "img": "https://i2.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "？？？「このゲーム面白い」俺「どのへんが面白いの」？？？「広大なフィールド、そしてグラフィック」",
+   "link": "https://ff14hikasensokuhou.com/e/30027",
+   "date": 1797494413000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】FLのスウィフトメレーに賛否！ジョブによっては採用する価値がある？",
+   "link": "https://ff14hikasensokuhou.com/e/30026",
+   "date": 1797483630000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】新バトルシステム「エヴォルヴモード」は本当に大丈夫？期待も大きいが不安もあるユーザーさん",
+   "link": "https://ff14hikasensokuhou.com/e/30025",
+   "date": 1797474641000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425061838fdbs.png"
   },
   {
    "src": "hikasen",
@@ -454,25 +475,11 @@
    "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201711211805245d2.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】最近のウォーコー・チーテ、どうにもならない試合が多すぎる・・・",
-   "link": "https://ff14hikasensokuhou.com/e/29997",
-   "date": 1796983247000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】公式でDPSメーターを絶対に入れない理由何？",
-   "link": "https://ff14hikasensokuhou.com/e/29996",
-   "date": 1796972442000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/20161211000814ec2.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "好きだった「ゲームの隠し要素」ってなに？",
-   "link": "https://ff14hikasensokuhou.com/e/29995",
-   "date": 1796961655000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+   "src": "yan",
+   "title": "【FF14】FL「1位2位がリス取れないように一生遅延行為し続けてます」→「8点の命で50～200点のリスに干渉出来るなら価値ある行動」「リスのために命をささげる」",
+   "link": "https://yan-flash.com/articles/frontline-third-place-delay-captures",
+   "date": 1797476574000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「やけに長持ちするオプはどうやってるの」→「チェイサーの人達の意識一番影響大きいかな」「GTをちゃんと設定出来ない奴が案外いるのかもな」",
    "link": "https://yan-flash.com/articles/gorge-oppressor-how-to-survive",
    "date": 1796338847000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】黄金「続き物だから〜新生みたいなものだから〜って言うけど」→「新生の方が明確にクソいよ」「紅蓮はゴールがブレなかった、黄金は目的が二転三転」",
-   "link": "https://yan-flash.com/articles/dawntrail-vs-arr-story-comparison",
-   "date": 1796252665000,
    "img": ""
   }
  ]
