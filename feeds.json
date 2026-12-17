@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797497026581,
+ "updatedAt": 1797521942274,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,20 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】開幕はタンク・メレーだらけで期待したのに……気付けば遠隔まみれになるFL",
+   "link": "https://ff14hikasensokuhou.com/e/30029",
+   "date": 1797516024000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】お前ら新ジョブやるの？",
+   "link": "https://ff14hikasensokuhou.com/e/30028",
+   "date": 1797505208000,
+   "img": "https://blog-imgs-187.fc2.com/f/f/1/ff14hikasensokuhou/202610311119306ebs.png"
+  },
+  {
+   "src": "hikasen",
    "title": "？？？「このゲーム面白い」俺「どのへんが面白いの」？？？「広大なフィールド、そしてグラフィック」",
    "link": "https://ff14hikasensokuhou.com/e/30027",
    "date": 1797494413000,
@@ -461,18 +475,11 @@
    "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】IDのまとめ進行はタンクとヒーラーの判断次第？DPSが口を出すべきではないとの声も",
-   "link": "https://ff14hikasensokuhou.com/e/29999",
-   "date": 1797037921000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715122858c83.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】暗黒騎士は連続攻撃に弱い？ブラックナイトの仕様を見直してほしいとの意見",
-   "link": "https://ff14hikasensokuhou.com/e/29998",
-   "date": 1796994000000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/201711211805245d2.jpg"
+   "src": "yan",
+   "title": "【FF14】「モモラ・モラ（魚の方）をずっと買い占めてる人いるんだけど」→「使い道のないクラフター素材を数10スタック貯めてる猛者もいるよ」",
+   "link": "https://yan-flash.com/articles/who-buys-up-all-the-momora-mora",
+   "date": 1797498198000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「FFオリジンが安売りしてるから買って遊んでるけど、普通に面白くて驚いてるわ」→「秘話は深掘りだから別じゃない？」「15はオープンワールドでドライブと釣りを楽しむゲームだ」",
    "link": "https://yan-flash.com/articles/ff-origin-ff15-cheap-fun-side-media",
    "date": 1796353265000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「やけに長持ちするオプはどうやってるの」→「チェイサーの人達の意識一番影響大きいかな」「GTをちゃんと設定出来ない奴が案外いるのかもな」",
-   "link": "https://yan-flash.com/articles/gorge-oppressor-how-to-survive",
-   "date": 1796338847000,
    "img": ""
   }
  ]
