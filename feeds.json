@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797567420394,
+ "updatedAt": 1797590632648,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -19,6 +19,20 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "「第49回 FFXIVコミュニティ放送」12月25日（金）放送決定！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/c039264f2f0fb39eeeff3a5e849b6c2c1805ef16",
+   "date": 1797584400000,
+   "img": "https://img.finalfantasyxiv.com/t/c039264f2f0fb39eeeff3a5e849b6c2c1805ef16.jpg?1797587859"
+  },
+  {
+   "src": "lodestone",
+   "title": "「ベンチマークでキャラメイク！ スクリーンショットキャンペーン」開催！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/a41dba9e52ca6b7a79de35050d4a396cb08bfc11",
+   "date": 1797577200000,
+   "img": "https://img.finalfantasyxiv.com/t/a41dba9e52ca6b7a79de35050d4a396cb08bfc11.jpg?1797576514"
+  },
   {
    "src": "lodestone",
    "title": "オプションアイテム追加＆期間限定セール スタート！",
@@ -144,20 +158,6 @@
    "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/479290132698ed3804031f11a016a46d516db018",
    "date": 1795507200000,
    "img": "https://img.finalfantasyxiv.com/t/479290132698ed3804031f11a016a46d516db018.png?1795507597"
-  },
-  {
-   "src": "lodestone",
-   "title": "「第94回 FFXIV PLL」12月4日（金）放送決定！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/24840cb713392c9615cf58fde06dbd8f940a16e8",
-   "date": 1795165200000,
-   "img": "https://img.finalfantasyxiv.com/t/24840cb713392c9615cf58fde06dbd8f940a16e8.png?1795165366"
-  },
-  {
-   "src": "lodestone",
-   "title": "チョコボレースVRが「ティフォニウム 新宿」にも登場決定！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/85f352555049bfbbd093660ade93c01fc572d1f8",
-   "date": 1795147200000,
-   "img": "https://img.finalfantasyxiv.com/t/85f352555049bfbbd093660ade93c01fc572d1f8.jpg?1795147113"
   },
   {
    "src": "yt-official",
