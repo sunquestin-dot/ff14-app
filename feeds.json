@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797680166982,
+ "updatedAt": 1797722246092,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -476,6 +476,13 @@
   },
   {
    "src": "yan",
+   "title": "【FF14】「最高難易度のコンテンツをクリアした後の更なる体験って何？」→「絶クリアした人だけがいけるフィールドがあればいいんちゃう？」「もしかして大迷宮バハムート」",
+   "link": "https://yan-flash.com/articles/ultimate-clear-rewards-exclusive-field",
+   "date": 1797721311000,
+   "img": ""
+  },
+  {
+   "src": "yan",
    "title": "【FF14】「モモラ・モラ（魚の方）をずっと買い占めてる人いるんだけど」→「使い道のないクラフター素材を数10スタック貯めてる猛者もいるよ」",
    "link": "https://yan-flash.com/articles/who-buys-up-all-the-momora-mora",
    "date": 1797498198000,
@@ -675,13 +682,6 @@
    "title": "【FF14】「FF9やってないからゼレニアの元ネタ知らんくて」→「雑に消費すんなって話でしょ」「8は何かとスルーされがちなのにエデンで丁寧に扱われて感動したよ」",
    "link": "https://yan-flash.com/articles/zelenia-ff9-vs-eden-ff8-references",
    "date": 1796374885000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「FFオリジンが安売りしてるから買って遊んでるけど、普通に面白くて驚いてるわ」→「秘話は深掘りだから別じゃない？」「15はオープンワールドでドライブと釣りを楽しむゲームだ」",
-   "link": "https://yan-flash.com/articles/ff-origin-ff15-cheap-fun-side-media",
-   "date": 1796353265000,
    "img": ""
   }
  ]
