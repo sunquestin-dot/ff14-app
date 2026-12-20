@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797722246092,
+ "updatedAt": 1797732613644,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,13 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】ゴージが廃れた原因はフルパ固定？初心者が一方的に狩られる環境に不満",
+   "link": "https://ff14hikasensokuhou.com/e/30039",
+   "date": 1797726974000,
+   "img": "https://blog-imgs-123.fc2.com/f/f/1/ff14hikasensokuhou/20190215221550082.jpg"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】OTPを設定していても絶対に安全とは限らない？不審なURLにアクセスしないことが大切",
    "link": "https://ff14hikasensokuhou.com/e/30038",
    "date": 1797674421000,
@@ -466,13 +473,6 @@
    "link": "https://ff14hikasensokuhou.com/e/30010",
    "date": 1797220829000,
    "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160715122858c83.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】ワイのセキュリティトークン、ついにバッテリーが尽きそう",
-   "link": "https://ff14hikasensokuhou.com/e/30009",
-   "date": 1797210038000,
-   "img": "https://blog-imgs-161.fc2.com/f/f/1/ff14hikasensokuhou/2023050900363872a.jpg"
   },
   {
    "src": "yan",
