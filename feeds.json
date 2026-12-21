@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797817932066,
+ "updatedAt": 1797841816113,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -19,6 +19,13 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "「第94回 FFXIVプロデューサーレターLIVE」のまとめを公開！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/6b040f751baa2a4a2940db6cb000a1e241b4ba2f",
+   "date": 1797840000000,
+   "img": "https://img.finalfantasyxiv.com/t/6b040f751baa2a4a2940db6cb000a1e241b4ba2f.png?1797840272"
+  },
   {
    "src": "lodestone",
    "title": "「第49回 FFXIVコミュニティ放送」12月25日（金）放送決定！",
@@ -153,13 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/86555b365a518238debcd3814c3eb0f81da40f3f.png?1795510726"
   },
   {
-   "src": "lodestone",
-   "title": "「モグモグ★コレクション ～天文に至る路 Part2～」12月1日（火）スタート！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/479290132698ed3804031f11a016a46d516db018",
-   "date": 1795507200000,
-   "img": "https://img.finalfantasyxiv.com/t/479290132698ed3804031f11a016a46d516db018.png?1795507597"
-  },
-  {
    "src": "yt-official",
    "title": "Duty Commenced - North American Community Team Stream (December 2026)",
    "link": "https://www.youtube.com/watch?v=9_XPDAkD2ug",
@@ -263,6 +263,20 @@
    "link": "https://www.youtube.com/watch?v=aEKCEhJOT3w",
    "date": 1794217381000,
    "img": "https://i2.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】白銀レイドのボスは誰に戦うことなるのか",
+   "link": "https://ff14hikasensokuhou.com/e/30047",
+   "date": 1797838257000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】ウォーリア・オブ・ライトとかいう未だに全滅することがあるコンテンツｗｗｗｗｗｗ",
+   "link": "https://ff14hikasensokuhou.com/e/30046",
+   "date": 1797825650000,
+   "img": "https://blog-imgs-139.fc2.com/f/f/1/ff14hikasensokuhou/20201206215810a30s.jpg"
   },
   {
    "src": "hikasen",
@@ -459,20 +473,6 @@
    "link": "https://ff14hikasensokuhou.com/e/30018",
    "date": 1797372005000,
    "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】今モブハントやる人って何が目的なの？",
-   "link": "https://ff14hikasensokuhou.com/e/30016",
-   "date": 1797339616000,
-   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/20160705083923984.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】コンパニオンアプリからゲーム内のPT募集が見れるように！",
-   "link": "https://ff14hikasensokuhou.com/e/30017",
-   "date": 1797327402000,
-   "img": "https://blog-imgs-119.fc2.com/f/f/1/ff14hikasensokuhou/20180731104136756.jpg"
   },
   {
    "src": "yan",
