@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797901019714,
+ "updatedAt": 1797924385613,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "yt-official": {
    "ok": true,
-   "count": 15
+   "count": 30
   },
   "hikasen": {
    "ok": true,
@@ -163,106 +163,232 @@
    "src": "yt-official",
    "title": "Duty Commenced - North American Community Team Stream (December 2026)",
    "link": "https://www.youtube.com/watch?v=9_XPDAkD2ug",
-   "date": 1797469668000,
-   "img": "https://i2.ytimg.com/vi/9_XPDAkD2ug/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "基調講演まとめ - FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14  #白銀のワンダラー",
-   "link": "https://www.youtube.com/shorts/oidSBAlY93I",
-   "date": 1797232258000,
-   "img": "https://i4.ytimg.com/vi/oidSBAlY93I/hqdefault.jpg"
+   "date": 1797492386279,
+   "img": "https://i.ytimg.com/vi/9_XPDAkD2ug/hqdefault.jpg"
   },
   {
    "src": "yt-official",
    "title": "基調講演 - Keynote｜FINAL FANTASY XIV Fan Festival 2026 in TOKYO",
    "link": "https://www.youtube.com/watch?v=5h6NM1ubp7E",
-   "date": 1797232223000,
-   "img": "https://i2.ytimg.com/vi/5h6NM1ubp7E/hqdefault.jpg"
+   "date": 1797233186279,
+   "img": "https://i.ytimg.com/vi/5h6NM1ubp7E/hqdefault.jpg"
   },
   {
    "src": "yt-official",
    "title": "基調講演まとめ - FINAL FANTASY XIV Fan Festival 2026 in Tokyo",
    "link": "https://www.youtube.com/watch?v=tipAVI2SSkw",
-   "date": 1797232189000,
-   "img": "https://i1.ytimg.com/vi/tipAVI2SSkw/hqdefault.jpg"
+   "date": 1797233186279,
+   "img": "https://i.ytimg.com/vi/tipAVI2SSkw/hqdefault.jpg"
   },
   {
    "src": "yt-official",
    "title": "FINAL FANTASY XIV at FAN FESTIVAL 2026 in TOKYO",
    "link": "https://www.youtube.com/watch?v=aw8tOdXcgVI",
-   "date": 1797073211000,
-   "img": "https://i2.ytimg.com/vi/aw8tOdXcgVI/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
-   "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
-   "date": 1796395789000,
-   "img": "https://i4.ytimg.com/vi/c00DlNKBQmU/hqdefault.jpg"
+   "date": 1797146786279,
+   "img": "https://i.ytimg.com/vi/aw8tOdXcgVI/hqdefault.jpg"
   },
   {
    "src": "yt-official",
    "title": "THE PRIMALS Live at Download Festival 2026 | Full Set & Behind the Scenes",
    "link": "https://www.youtube.com/watch?v=CxufvYXzJi0",
-   "date": 1796394241000,
-   "img": "https://i4.ytimg.com/vi/CxufvYXzJi0/hqdefault.jpg"
+   "date": 1796714786279,
+   "img": "https://i.ytimg.com/vi/CxufvYXzJi0/hqdefault.jpg"
   },
   {
    "src": "yt-official",
-   "title": "FINAL FANTASY XIV: Evercold Benchmark Trailer",
+   "title": "FINAL FANTASY XIV: EVERCOLD Benchmark Trailer",
    "link": "https://www.youtube.com/watch?v=LnM5Zm3J25I",
-   "date": 1796382420000,
-   "img": "https://i1.ytimg.com/vi/LnM5Zm3J25I/hqdefault.jpg"
+   "date": 1796714786279,
+   "img": "https://i.ytimg.com/vi/LnM5Zm3J25I/hqdefault.jpg"
   },
   {
    "src": "yt-official",
-   "title": "#クリコン 初心者ガイド動画「\"基本ルール\"をチェックしよう」編 #FFXIV #FF14",
-   "link": "https://www.youtube.com/shorts/4WxtAfY8wQo",
-   "date": 1796360308000,
-   "img": "https://i1.ytimg.com/vi/4WxtAfY8wQo/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "#クリコン 初心者ガイド動画「活躍するための\"3つの鉄則\"」編 #FFXIV #FF14",
-   "link": "https://www.youtube.com/shorts/wdXwaZFoLnc",
-   "date": 1796360308000,
-   "img": "https://i4.ytimg.com/vi/wdXwaZFoLnc/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "#クリコン 初心者ガイド動画「時間切れからの\"大逆転\"」編 #FFXIV #FF14",
-   "link": "https://www.youtube.com/shorts/zaC_H5OptWE",
-   "date": 1796360308000,
-   "img": "https://i3.ytimg.com/vi/zaC_H5OptWE/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "Rise of the Wolves - North American Community Team PvP Stream (November 2026)",
-   "link": "https://www.youtube.com/watch?v=cNVwIiILY3o",
-   "date": 1795058482000,
-   "img": "https://i4.ytimg.com/vi/cNVwIiILY3o/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "Duty Commenced - North American Community Team Stream (November 13, 2026)",
-   "link": "https://www.youtube.com/watch?v=2JmHy4G6quM",
-   "date": 1794620108000,
-   "img": "https://i3.ytimg.com/vi/2JmHy4G6quM/hqdefault.jpg"
+   "title": "FINAL FANTASY XIV Letter from the Producer LIVE Part XCIV",
+   "link": "https://www.youtube.com/watch?v=c00DlNKBQmU",
+   "date": 1796714786279,
+   "img": "https://i.ytimg.com/vi/c00DlNKBQmU/hqdefault.jpg"
   },
   {
    "src": "yt-official",
    "title": "「クリスタルコンフリクト」初心者ガイド動画 第1弾「ルールと基本」編",
    "link": "https://www.youtube.com/watch?v=yj4x8TFy_zU",
-   "date": 1794476055000,
-   "img": "https://i2.ytimg.com/vi/yj4x8TFy_zU/hqdefault.jpg"
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/yj4x8TFy_zU/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "【ハイライト：ファイナル】クリスタルコンフリクト リージョンチャンピオンシップ 2026 Japan Powered by Logicool G",
+   "link": "https://www.youtube.com/watch?v=v066mGOY8Tg",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/v066mGOY8Tg/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "【ハイライト：セミファイナル2対戦目】クリスタルコンフリクト リージョンチャンピオンシップ 2026 Japan Powered by Logicool G",
+   "link": "https://www.youtube.com/watch?v=lAHaDmjK8cs",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/lAHaDmjK8cs/hqdefault.jpg"
   },
   {
    "src": "yt-official",
    "title": "【ハイライト：セミファイナル1対戦目】クリスタルコンフリクト リージョンチャンピオンシップ 2026 Japan Powered by Logicool G",
    "link": "https://www.youtube.com/watch?v=aEKCEhJOT3w",
-   "date": 1794217381000,
-   "img": "https://i2.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "ファイナルファンタジーXIV × ディーゼル スタイリングコンテスト｜ディーゼル特別賞 受賞コーディネート",
+   "link": "https://www.youtube.com/watch?v=7T3WZf1he_k",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/7T3WZf1he_k/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: EVERCOLD - New Mount “Valhallar Odin”",
+   "link": "https://www.youtube.com/watch?v=-K6aiJ52_ss",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/-K6aiJ52_ss/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: Evercold Full Trailer",
+   "link": "https://www.youtube.com/watch?v=1RawyqQLQ54",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/1RawyqQLQ54/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: Evercold Full Trailer",
+   "link": "https://www.youtube.com/watch?v=lXK6Kcdfeew",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/lXK6Kcdfeew/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: Evercold | Full Trailer | Launches February 23, 2027",
+   "link": "https://www.youtube.com/watch?v=8mN8N5O5ru0",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/8mN8N5O5ru0/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: EVERCOLD Full Trailer",
+   "link": "https://www.youtube.com/watch?v=_qY_Hc4xaQY",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/_qY_Hc4xaQY/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV — EVANGELION - Ghosts of Desire 『予告』",
+   "link": "https://www.youtube.com/watch?v=eTYVn5jBBSc",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/eTYVn5jBBSc/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: EVERCOLD - Dungeon Crawl",
+   "link": "https://www.youtube.com/watch?v=WiVABiUttiw",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/WiVABiUttiw/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: EVERCOLD - 第四世界の新たなフィールド",
+   "link": "https://www.youtube.com/watch?v=ucMMJMU69mg",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/ucMMJMU69mg/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: EVERCOLD - 新たな冒険の舞台「風の大陸船・スキーズブラズニル」",
+   "link": "https://www.youtube.com/watch?v=V7t0oR3-Hpg",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/V7t0oR3-Hpg/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: EVERCOLD - 新たな冒険の舞台「土の大陸船・セスルームニル」",
+   "link": "https://www.youtube.com/watch?v=35inH1cr1-M",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/35inH1cr1-M/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV: EVERCOLD - 新たなジョブ「ゼファー」",
+   "link": "https://www.youtube.com/watch?v=qX5jtcXjmts",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/qX5jtcXjmts/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FINAL FANTASY XIV at PAX Australia 2026",
+   "link": "https://www.youtube.com/watch?v=swSnBjYCFZA",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/swSnBjYCFZA/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "Rise of the Wolves - North American Community Team PvP Stream (November 2026)",
+   "link": "https://www.youtube.com/watch?v=cNVwIiILY3o",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/cNVwIiILY3o/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "Duty Commenced - North American Community Team Stream (November 13, 2026)",
+   "link": "https://www.youtube.com/watch?v=2JmHy4G6quM",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/2JmHy4G6quM/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "THE PRIMALS - \"Open Sky - The Theme from Dawntrail\" | Fan Festival 2026 in Tokyo",
+   "link": "https://www.youtube.com/watch?v=ktsfH8CWJP4",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/ktsfH8CWJP4/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "[Day 2] FINAL FANTASY XIV FAN FESTIVAL 2026 in TOKYO",
+   "link": "https://www.youtube.com/watch?v=ZN5682sEIrY",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/ZN5682sEIrY/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "山峡の涼風 ～オルコ・パチャ：昼～ / \"Windswept Echoes\" | Piano Concert | Fan Festival 2026 in Tokyo",
+   "link": "https://www.youtube.com/watch?v=haC0LgXzxJM",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/haC0LgXzxJM/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "[Day 1] FINAL FANTASY XIV FAN FESTIVAL 2026 in TOKYO",
+   "link": "https://www.youtube.com/watch?v=IUtPVmCtltY",
+   "date": 1795332386279,
+   "img": "https://i.ytimg.com/vi/IUtPVmCtltY/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】「みんなに家を！」と言うなら土地の複数所有を禁止してほしい？ハウジングの問題点",
+   "link": "https://ff14hikasensokuhou.com/e/30052",
+   "date": 1797922816000,
+   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180526093138525.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】「やることがない」じゃなくて「やりたいことがない」←これ",
+   "link": "https://ff14hikasensokuhou.com/e/30051",
+   "date": 1797910213000,
+   "img": "https://blog-imgs-92.fc2.com/f/f/1/ff14hikasensokuhou/201607082051260f7.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】今のフロントラインランキングに関心ある人っているの？",
+   "link": "https://ff14hikasensokuhou.com/e/30050",
+   "date": 1797901221000,
+   "img": "https://blog-imgs-119.fc2.com/f/f/1/ff14hikasensokuhou/2018072001261963a.png"
   },
   {
    "src": "hikasen",
@@ -454,25 +580,11 @@
    "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/20170907212943158.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】若葉「善王モグル・モグXII世ってコンサポで行けないの！？」",
-   "link": "https://ff14hikasensokuhou.com/e/30021",
-   "date": 1797415257000,
-   "img": "https://blog-imgs-98.fc2.com/f/f/1/ff14hikasensokuhou/2016122817553346c.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】4人IDのヒーラーは結局どれが強いの？",
-   "link": "https://ff14hikasensokuhou.com/e/30022",
-   "date": 1797404405000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/20160802181007e08.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】FLでBOTらしきキャラクターが増えている？",
-   "link": "https://ff14hikasensokuhou.com/e/30020",
-   "date": 1797393608000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
+   "src": "yan",
+   "title": "【FF14】「エヴォルヴが全ジョブピーキーな仕様だったら見限るかも」→「全ジョブピーキーな方が逆に面白いと思わんでもない」「エフェクト違うだけのジョブ多すぎる」",
+   "link": "https://yan-flash.com/articles/evolve-mode-peaky-jobs",
+   "date": 1797908686000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +787,6 @@
    "title": "【FF14】「そろそろ課金服はアカウント単位にするかパーツ毎のバラ売りにしろよな」→「楽譜は垢単位にして欲しいよなぁ」「若干バラ売り傾向にはなってきてるよ」",
    "link": "https://yan-flash.com/articles/cash-shop-outfits-account-wide-request",
    "date": 1796598284000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「鏡像世界で月にいったらレポリットたちに会えんの？」→「13世界の月に行かんかったか？」「月動かして逃げる段階でもその話一切無いので居ないと思う」",
-   "link": "https://yan-flash.com/articles/loporrits-on-mirror-shard-moons",
-   "date": 1796461368000,
    "img": ""
   }
  ]
