@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797876591732,
+ "updatedAt": 1797901019714,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -476,6 +476,13 @@
   },
   {
    "src": "yan",
+   "title": "【FF14】「接敵前のタンクにバリア張らない賢者多すぎや」→「接敵前のバリアはタンクのためとかじゃなくて賢者自身のためちゃうの」「タンクの為でもあるし自身の為でもある」",
+   "link": "https://yan-flash.com/articles/sage-barrier-before-pull",
+   "date": 1797894272000,
+   "img": ""
+  },
+  {
+   "src": "yan",
    "title": "【FF14】FL「先週から勝率がやばい(´Д`|||)1位25%…助けてください。」→「敵陣に踏み込んで範囲をぶっ放していく」「35%までもちなおしました。」",
    "link": "https://yan-flash.com/articles/frontline-gunbreaker-winrate-advice",
    "date": 1797757347000,
@@ -675,13 +682,6 @@
    "title": "【FF14】「鏡像世界で月にいったらレポリットたちに会えんの？」→「13世界の月に行かんかったか？」「月動かして逃げる段階でもその話一切無いので居ないと思う」",
    "link": "https://yan-flash.com/articles/loporrits-on-mirror-shard-moons",
    "date": 1796461368000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「攻撃バフとしてスウィフト使うのって1試合に何回あるんだ」→「スマイトは有利をもっと有利に」「スマイトが単純にあらゆる場面で強すぎる」",
-   "link": "https://yan-flash.com/articles/frontline-role-action-smite-swift-bulwark",
-   "date": 1796439752000,
    "img": ""
   }
  ]
