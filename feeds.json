@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798100640000,
+ "updatedAt": 1798127441213,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,20 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】120秒シナジー合わせの戦闘にもう飽きた？白銀でバースト中心の環境は変わるのか",
+   "link": "https://ff14hikasensokuhou.com/e/30065",
+   "date": 1798120845000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "30fpsと60fpsってそんなに違うの？",
+   "link": "https://ff14hikasensokuhou.com/e/30064",
+   "date": 1798110022000,
+   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260903181223cads.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】アラルレでニーアレイドを引きたくない！欲しい装備があっても解放をためらうユーザーさん",
    "link": "https://ff14hikasensokuhou.com/e/30063",
    "date": 1798099251000,
@@ -461,18 +475,11 @@
    "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180711000338da1.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】フロントラインで前に出ない味方に不満「マトンの方が勇気がある」と皮肉られる",
-   "link": "https://ff14hikasensokuhou.com/e/30035",
-   "date": 1797643251000,
-   "img": "https://blog-imgs-126.fc2.com/f/f/1/ff14hikasensokuhou/2019031217164321b.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】零式はもう難易度を落としてもいいと思うんだが",
-   "link": "https://ff14hikasensokuhou.com/e/30034",
-   "date": 1797598831000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/20170920015027150.jpg"
+   "src": "yan",
+   "title": "【FF14】FL「高揚を奪う楽しみが無いのはやはりつまらんな」→「高揚減らないほうがいいな」「近接の突撃死は相手に高揚ポイントをプレゼントしにいってるだけ」",
+   "link": "https://yan-flash.com/articles/frontline-battle-high-no-longer-drops",
+   "date": 1798103039000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「白銀ベンチマーク結果を貼ってみないか？」→「髪と肌と目の色がカラーピッカーから選べる」「結果もなにも黄金から必要スペック変わってなくね」",
    "link": "https://yan-flash.com/articles/evercold-benchmark-results",
    "date": 1796684476000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「モンクの絶空拳ってフロントラインだと使いどころムズくない？」→「LB警戒して、とりあえずふっとばしてる」「無敵のナイトもダメージはないけど吹き飛ぶのだ」",
-   "link": "https://yan-flash.com/articles/frontline-monk-knockback-usage",
-   "date": 1796634024000,
    "img": ""
   }
  ]
