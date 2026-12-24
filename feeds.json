@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798060006455,
+ "updatedAt": 1798076519690,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,13 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】？？？「FLの固定は戦力的にはソロより弱い」",
+   "link": "https://ff14hikasensokuhou.com/e/30060",
+   "date": 1798068643000,
+   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】ハウジング撤去の虚無感は想像以上？休止するきっかけになるとの意見",
    "link": "https://ff14hikasensokuhou.com/e/30059",
    "date": 1798034444000,
@@ -468,11 +475,11 @@
    "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/20170824161001dcc.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "レベルアップ時に全回復しないゲームって今どきダルいよな",
-   "link": "https://ff14hikasensokuhou.com/e/30030",
-   "date": 1797555657000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+   "src": "yan",
+   "title": "【FF14】「ファイナルヘヴンまとめって何？」→「突き当たりで止まるまでノンストップで駆け抜けてまとめまくるタンクのことね」「全滅するごとに敵の数が減ってれば成功」",
+   "link": "https://yan-flash.com/articles/final-heaven-wall-to-wall-pull-tank",
+   "date": 1798066991000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「定型文で、〇〇しないでほしい、みたいなやめてくれ的な表現がほしい」→「京都的な遠回しな嫌味」「否定形は大体通じないしハラスメント一直線」",
    "link": "https://yan-flash.com/articles/quick-chat-polite-request-phrases",
    "date": 1796623216000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「キャスから蘇生はなくしていい」→「レースですら赤召使われてるのに」「EVOが来たらさらにプレイヤーのユーティリティ性が重宝されるゲームになる気がしてる」",
-   "link": "https://yan-flash.com/articles/caster-raise-utility-debate",
-   "date": 1796612404000,
    "img": ""
   }
  ]
