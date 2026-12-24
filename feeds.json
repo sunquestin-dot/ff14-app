@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798076519690,
+ "updatedAt": 1798100640000,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -168,6 +168,13 @@
   },
   {
    "src": "yt-official",
+   "title": "第49回 FFXIVコミュニティ放送",
+   "link": "https://www.youtube.com/watch?v=b9i_oiiTKaw",
+   "date": 1797389821000,
+   "img": "https://i3.ytimg.com/vi/b9i_oiiTKaw/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
    "title": "基調講演まとめ - FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14  #白銀のワンダラー",
    "link": "https://www.youtube.com/shorts/oidSBAlY93I",
    "date": 1797232258000,
@@ -258,11 +265,25 @@
    "img": "https://i2.ytimg.com/vi/yj4x8TFy_zU/hqdefault.jpg"
   },
   {
-   "src": "yt-official",
-   "title": "【ハイライト：セミファイナル1対戦目】クリスタルコンフリクト リージョンチャンピオンシップ 2026 Japan Powered by Logicool G",
-   "link": "https://www.youtube.com/watch?v=aEKCEhJOT3w",
-   "date": 1794217381000,
-   "img": "https://i2.ytimg.com/vi/aEKCEhJOT3w/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】アラルレでニーアレイドを引きたくない！欲しい装備があっても解放をためらうユーザーさん",
+   "link": "https://ff14hikasensokuhou.com/e/30063",
+   "date": 1798099251000,
+   "img": "https://blog-imgs-139.fc2.com/f/f/1/ff14hikasensokuhou/20210416002814457.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】黄金コンテンツって全体的に難しかったの？",
+   "link": "https://ff14hikasensokuhou.com/e/30062",
+   "date": 1798088401000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/202312122346519cbs.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "おまんらゲームやるとき難しいモードでやる？",
+   "link": "https://ff14hikasensokuhou.com/e/30061",
+   "date": 1798077606000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
   },
   {
    "src": "hikasen",
@@ -454,25 +475,11 @@
    "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/20170920015027150.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "お前らが当時PS3を購入した理由",
-   "link": "https://ff14hikasensokuhou.com/e/30033",
-   "date": 1797588009000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/PS3.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】FLのタンクは味方次第で活躍できない？肉壁役を押し付けられる現状に不満",
-   "link": "https://ff14hikasensokuhou.com/e/30032",
-   "date": 1797577243000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】お前らモブハントツアーのテレポってどうしてるの？",
-   "link": "https://ff14hikasensokuhou.com/e/30031",
-   "date": 1797566400000,
-   "img": "https://blog-imgs-112.fc2.com/f/f/1/ff14hikasensokuhou/20170824161001dcc.jpg"
+   "src": "yan",
+   "title": "【FF14】「他ゲーによくあるスタンプみたいのあればいいのにな」→「マジックプリズムアイテムは頭上に数秒表示できるし」「スタンプはギミックが見にくくなるから揉めそうやな」",
+   "link": "https://yan-flash.com/articles/party-stamp-marker-for-gather-spread",
+   "date": 1798081413000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】FL「モンクの絶空拳ってフロントラインだと使いどころムズくない？」→「LB警戒して、とりあえずふっとばしてる」「無敵のナイトもダメージはないけど吹き飛ぶのだ」",
    "link": "https://yan-flash.com/articles/frontline-monk-knockback-usage",
    "date": 1796634024000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「定型文で、〇〇しないでほしい、みたいなやめてくれ的な表現がほしい」→「京都的な遠回しな嫌味」「否定形は大体通じないしハラスメント一直線」",
-   "link": "https://yan-flash.com/articles/quick-chat-polite-request-phrases",
-   "date": 1796623216000,
    "img": ""
   }
  ]
