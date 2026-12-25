@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798162446872,
+ "updatedAt": 1798188012555,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -19,6 +19,20 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "「降神祭」1月1日（金）より開催！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/173ed30671fe95af512fb4f7b797996544110f7d",
+   "date": 1798185600000,
+   "img": "https://img.finalfantasyxiv.com/t/173ed30671fe95af512fb4f7b797996544110f7d.jpg?1798185759"
+  },
+  {
+   "src": "lodestone",
+   "title": "FINAL FANTASY XIV Wedding で「白銀のワンダラー」発売記念試食フェアを開催！",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/0d1a70d12e3ae3a0bcb9c66c6c0e77b58ab3d425",
+   "date": 1798171200000,
+   "img": "https://img.finalfantasyxiv.com/t/0d1a70d12e3ae3a0bcb9c66c6c0e77b58ab3d425.jpg?1798170966"
+  },
   {
    "src": "lodestone",
    "title": "Chillアレンジ「Sanctuary's Heart」シリーズ第2弾 本日発売！",
@@ -146,18 +160,39 @@
    "img": "https://img.finalfantasyxiv.com/t/191309a4484918ca450c38bd5f554b1bc3f23f42.png?1796197572"
   },
   {
-   "src": "lodestone",
-   "title": "マウント「でぶ黒チョコボ」が当たる！Xフォロー＆RPキャンペーン 第2弾実施！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/d7e2ea535f5f4064952bcd93d0e284de48d2c20b",
-   "date": 1796115600000,
-   "img": "https://img.finalfantasyxiv.com/t/d7e2ea535f5f4064952bcd93d0e284de48d2c20b.png?1796115529"
+   "src": "yt-official",
+   "title": "FAN INTERVIEW Vol.5- FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14 #白銀のワンダラー",
+   "link": "https://www.youtube.com/shorts/IaI1wUGrbb8",
+   "date": 1798182080000,
+   "img": "https://i2.ytimg.com/vi/IaI1wUGrbb8/hqdefault.jpg"
   },
   {
-   "src": "lodestone",
-   "title": "「ファンアートコンテスト 2026」入賞作品発表！",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/b1f6d5a5cf7ed24f50ec035fe300cf0a72260f9d",
-   "date": 1796112000000,
-   "img": "https://img.finalfantasyxiv.com/t/b1f6d5a5cf7ed24f50ec035fe300cf0a72260f9d.jpg?1796349597"
+   "src": "yt-official",
+   "title": "FAN INTERVIEW Vol.4- FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14 #白銀のワンダラー",
+   "link": "https://www.youtube.com/shorts/0A_tUtkQ4pU",
+   "date": 1798182076000,
+   "img": "https://i1.ytimg.com/vi/0A_tUtkQ4pU/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FAN INTERVIEW Vol.3- FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14 #白銀のワンダラー",
+   "link": "https://www.youtube.com/shorts/9Wq33y2bX50",
+   "date": 1798182067000,
+   "img": "https://i2.ytimg.com/vi/9Wq33y2bX50/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FAN INTERVIEW Vol.2- FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14 #白銀のワンダラー",
+   "link": "https://www.youtube.com/shorts/pUQ58JXoiUg",
+   "date": 1798182059000,
+   "img": "https://i1.ytimg.com/vi/pUQ58JXoiUg/hqdefault.jpg"
+  },
+  {
+   "src": "yt-official",
+   "title": "FAN INTERVIEW Vol.1- FINAL FANTASY XIV Fan Festival 2026 in Tokyo #FF14 #白銀のワンダラー",
+   "link": "https://www.youtube.com/shorts/3dWBcGhsxwU",
+   "date": 1798182049000,
+   "img": "https://i4.ytimg.com/vi/3dWBcGhsxwU/hqdefault.jpg"
   },
   {
    "src": "yt-official",
@@ -230,39 +265,18 @@
    "img": "https://i1.ytimg.com/vi/4WxtAfY8wQo/hqdefault.jpg"
   },
   {
-   "src": "yt-official",
-   "title": "#クリコン 初心者ガイド動画「活躍するための\"3つの鉄則\"」編 #FFXIV #FF14",
-   "link": "https://www.youtube.com/shorts/wdXwaZFoLnc",
-   "date": 1796360308000,
-   "img": "https://i4.ytimg.com/vi/wdXwaZFoLnc/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】ドマ式麻雀は攻めるプレイヤーが多い？有段者卓で全然降りない相手にボコボコにされる",
+   "link": "https://ff14hikasensokuhou.com/e/30068",
+   "date": 1798178429000,
+   "img": "https://blog-imgs-123.fc2.com/f/f/1/ff14hikasensokuhou/20190107090916a0a.jpg"
   },
   {
-   "src": "yt-official",
-   "title": "#クリコン 初心者ガイド動画「時間切れからの\"大逆転\"」編 #FFXIV #FF14",
-   "link": "https://www.youtube.com/shorts/zaC_H5OptWE",
-   "date": 1796360308000,
-   "img": "https://i3.ytimg.com/vi/zaC_H5OptWE/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "Rise of the Wolves - North American Community Team PvP Stream (November 2026)",
-   "link": "https://www.youtube.com/watch?v=cNVwIiILY3o",
-   "date": 1795058482000,
-   "img": "https://i4.ytimg.com/vi/cNVwIiILY3o/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "Duty Commenced - North American Community Team Stream (November 13, 2026)",
-   "link": "https://www.youtube.com/watch?v=2JmHy4G6quM",
-   "date": 1794620108000,
-   "img": "https://i3.ytimg.com/vi/2JmHy4G6quM/hqdefault.jpg"
-  },
-  {
-   "src": "yt-official",
-   "title": "「クリスタルコンフリクト」初心者ガイド動画 第1弾「ルールと基本」編",
-   "link": "https://www.youtube.com/watch?v=yj4x8TFy_zU",
-   "date": 1794476055000,
-   "img": "https://i2.ytimg.com/vi/yj4x8TFy_zU/hqdefault.jpg"
+   "src": "hikasen",
+   "title": "【FF14】一番ジョブ格差が少なかったのはいつ？",
+   "link": "https://ff14hikasensokuhou.com/e/30067",
+   "date": 1798167859000,
+   "img": "https://blog-imgs-148.fc2.com/f/f/1/ff14hikasensokuhou/202201210727438b8s.jpg"
   },
   {
    "src": "hikasen",
@@ -461,18 +475,11 @@
    "img": "https://blog-imgs-123.fc2.com/f/f/1/ff14hikasensokuhou/20190215221550082.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】OTPを設定していても絶対に安全とは限らない？不審なURLにアクセスしないことが大切",
-   "link": "https://ff14hikasensokuhou.com/e/30038",
-   "date": 1797674421000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "「グラフィックがショボいゲームは古臭い」って風潮おかしくない？",
-   "link": "https://ff14hikasensokuhou.com/e/30037",
-   "date": 1797663627000,
-   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+   "src": "yan",
+   "title": "【FF14】「庭具で墓石ってほしい　休止してるフレたちを弔ってやりたい」→「それフレに喧嘩売ってないか？」「正直縁切られても文句言えないネタよ。」",
+   "link": "https://yan-flash.com/articles/housing-tombstone-for-inactive-friends-joke",
+   "date": 1798167608000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】FL「被ダメを吸わないプレイヤーはPVEだとギミック無視してるプレイヤーと同列」→「中の奴がブレイブハートかチキンハートか」「被ダメだけは一人前だわ…」",
    "link": "https://yan-flash.com/articles/frontline-damage-taken-brave-or-chicken",
    "date": 1796720512000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「ギンダラってなに？」→「キムチ鍋、寄せ鍋、どの鍋にも合うし煮付けや西京焼きもいいよね！」「まぁ略称で言うなら従来どおり白銀よな。」",
-   "link": "https://yan-flash.com/articles/gindara-abbreviation-confusion",
-   "date": 1796698890000,
    "img": ""
   }
  ]
