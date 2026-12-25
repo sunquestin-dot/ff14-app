@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798127441213,
+ "updatedAt": 1798162446872,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,13 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】制圧戦はタンクゲー？前に出ない遠隔ジョブへの不満が噴出",
+   "link": "https://ff14hikasensokuhou.com/e/30066",
+   "date": 1798157217000,
+   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180519143220ac3.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】120秒シナジー合わせの戦闘にもう飽きた？白銀でバースト中心の環境は変わるのか",
    "link": "https://ff14hikasensokuhou.com/e/30065",
    "date": 1798120845000,
@@ -468,11 +475,11 @@
    "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】黒魔道士をレベル76まで育てたのにファイジャを使っていなかった！スキルの仕様に今さら気付く",
-   "link": "https://ff14hikasensokuhou.com/e/30036",
-   "date": 1797652831000,
-   "img": "https://blog-imgs-117.fc2.com/f/f/1/ff14hikasensokuhou/20180711000338da1.jpg"
+   "src": "yan",
+   "title": "【FF14】「CFでAoE避けない人って何レベくらいからギルティ？」→「プレイ歴2年目以上は確信犯でギルティ」「床踏みに戻らないから毎回死んでる」",
+   "link": "https://yan-flash.com/articles/duty-finder-players-ignoring-aoe-guilty",
+   "date": 1798153489000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「ギンダラってなに？」→「キムチ鍋、寄せ鍋、どの鍋にも合うし煮付けや西京焼きもいいよね！」「まぁ略称で言うなら従来どおり白銀よな。」",
    "link": "https://yan-flash.com/articles/gindara-abbreviation-confusion",
    "date": 1796698890000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「白銀ベンチマーク結果を貼ってみないか？」→「髪と肌と目の色がカラーピッカーから選べる」「結果もなにも黄金から必要スペック変わってなくね」",
-   "link": "https://yan-flash.com/articles/evercold-benchmark-results",
-   "date": 1796684476000,
    "img": ""
   }
  ]
