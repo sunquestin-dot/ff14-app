@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798297524492,
+ "updatedAt": 1798327526330,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,13 @@
   },
   {
    "src": "hikasen",
+   "title": "【FF14】代行クリアでイキるやつってなんなんだろうな",
+   "link": "https://ff14hikasensokuhou.com/e/30077",
+   "date": 1798326005000,
+   "img": "https://blog-imgs-126.fc2.com/f/f/1/ff14hikasensokuhou/201903271951158f0.jpg"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】白銀でモブハントに変化はあるのか",
    "link": "https://ff14hikasensokuhou.com/e/30076",
    "date": 1798293620000,
@@ -468,11 +475,11 @@
    "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/game_tetsuya_man.png"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】白銀レイドのボスは誰に戦うことなるのか",
-   "link": "https://ff14hikasensokuhou.com/e/30047",
-   "date": 1797838257000,
-   "img": "https://blog-imgs-183.fc2.com/f/f/1/ff14hikasensokuhou/20260425072801e0fs.png"
+   "src": "yan",
+   "title": "【FF14】「漆黒のAモブってもうみんな自由に倒してもセーフ？」→「何でも見つけ次第倒してOK」「シャウトで晒しは普通にしてくる。」「えーもう倒してきてしまった…」",
+   "link": "https://yan-flash.com/articles/shadowbringers-a-rank-hunt-free-to-kill",
+   "date": 1798326170000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】黄金「ゾラージャはバックボーンも堕ち前の絡みも少なすぎる」→「なぜこんなテンプレがゾラージャにできなかったのか」「部族exとかいう隠れたとこでやっと語られる」",
    "link": "https://yan-flash.com/articles/dawntrail-zoraja-backstory-lacking",
    "date": 1796785390000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「pc買うかまじなやむ」→「PCに関してはもう今が一番安いって言っていいと思う」「ずっと時期が悪いだろうから欲しい時が買い時だ」",
-   "link": "https://yan-flash.com/articles/pc-upgrade-buy-now-or-wait",
-   "date": 1796770974000,
    "img": ""
   }
  ]
