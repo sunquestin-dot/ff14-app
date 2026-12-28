@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798447547038,
+ "updatedAt": 1798487362819,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,13 @@
   },
   {
    "src": "hikasen",
+   "title": "？？？「ゲームがめんどくさくなった時、人は大人になる」",
+   "link": "https://ff14hikasensokuhou.com/e/30085",
+   "date": 1798455603000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
    "title": "【FF14】ウォーコー・チーテで遠隔ジョブはサークルに乗るべき？タンク・近接が占拠するべきとの意見も",
    "link": "https://ff14hikasensokuhou.com/e/30084",
    "date": 1798444839000,
@@ -468,11 +475,11 @@
    "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
   },
   {
-   "src": "hikasen",
-   "title": "【FF14】FLで遠隔が多すぎると本当に勝てないのか",
-   "link": "https://ff14hikasensokuhou.com/e/30055",
-   "date": 1797991205000,
-   "img": "https://blog-imgs-131.fc2.com/f/f/1/ff14hikasensokuhou/20191210191927330.png"
+   "src": "yan",
+   "title": "【FF14】FL「エフェクトガン盛りしたままプレイしてるの居るけど、目が痛くならないのだろうか」→「切レルものということを知らない」「基本エフェクト切ってるからな」",
+   "link": "https://yan-flash.com/articles/frontline-pvp-effects-too-bright",
+   "date": 1798448417000,
+   "img": ""
   },
   {
    "src": "yan",
@@ -675,13 +682,6 @@
    "title": "【FF14】「なんでff14ってこんなに飽きないんだろう？？」→「小さい面白さの集合体だからだと思う」「ゲームじゃなくて場だよねってのは長生きネトゲあるある」",
    "link": "https://yan-flash.com/articles/why-ff14-never-gets-old",
    "date": 1797116510000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】FL「このゲーム性でdotばら撒きってどう考えても強いけど回復の手軽さが向かい風か」→「戦わない奴だけ殺す毒w」「現状は話にならん弱さ」",
-   "link": "https://yan-flash.com/articles/frontline-dot-scholar-poison",
-   "date": 1796979878000,
    "img": ""
   }
  ]
