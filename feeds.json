@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798406157080,
+ "updatedAt": 1798421350033,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -266,6 +266,13 @@
   },
   {
    "src": "yan",
+   "title": "【FF14】「敬遠してるコンテンツ、やってみるとどれも楽しいよ」→「力の塔100周した？」「俺？魔の塔は200周くらいしたよ」「力の塔は準備が怠いから仕方ないと思う」",
+   "link": "https://yan-flash.com/articles/forked-tower-blood-fun-or-broken",
+   "date": 1798412669000,
+   "img": ""
+  },
+  {
+   "src": "yan",
    "title": "【FF14】FL「自軍が勝った負けたに執拗に執着するっていったい何なの？」→「勝ったほうが報酬も高いの知らのか？」「所属GCでチームが固定されたんだけど」",
    "link": "https://yan-flash.com/articles/frontline-why-care-about-winning",
    "date": 1798362214000,
@@ -465,13 +472,6 @@
    "title": "【FF14】「漆黒のAモブ討伐したんだけどさ、マジで『勝手に〇さないで』ってTelが飛んできてちょっと笑ったわ」→「お気持ちTellなんて気にせず好きに狩っていいよ」",
    "link": "https://yan-flash.com/articles/a-rank-hunt-dont-kill-tell",
    "date": 1796958257000,
-   "img": ""
-  },
-  {
-   "src": "yan",
-   "title": "【FF14】「人の答えなぞるだけよりブラインドの方が面白そうじゃない？」→「わいらの100の言葉よりも1の経験」「予習はしないけど、答え合わせはする」",
-   "link": "https://yan-flash.com/articles/blind-raid-progression-without-guides",
-   "date": 1796943842000,
    "img": ""
   }
  ]
