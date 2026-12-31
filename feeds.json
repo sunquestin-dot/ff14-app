@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798707612492,
+ "updatedAt": 1798736756190,
  "sources": {
   "lodestone": {
    "ok": true,
@@ -19,6 +19,13 @@
   }
  },
  "items": [
+  {
+   "src": "lodestone",
+   "title": "新年のご挨拶",
+   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/82460753b13ec6b8b6a7809737cd8e9f0c432bb0",
+   "date": 1798729200000,
+   "img": "https://img.finalfantasyxiv.com/t/82460753b13ec6b8b6a7809737cd8e9f0c432bb0.png?1798176269"
+  },
   {
    "src": "lodestone",
    "title": "オプションアイテムが追加されます！",
@@ -153,13 +160,6 @@
    "img": "https://img.finalfantasyxiv.com/t/93d11516a58bdf79d5f624c1c834cf2e08a3fccd.png?1796720749"
   },
   {
-   "src": "lodestone",
-   "title": "ジャンプフェスタ2027 出展情報",
-   "link": "https://jp.finalfantasyxiv.com/lodestone/topics/detail/eaed09e82cbe3b287028b239b540eafde44352e7",
-   "date": 1796353200000,
-   "img": "https://img.finalfantasyxiv.com/t/eaed09e82cbe3b287028b239b540eafde44352e7.jpg?1796353605"
-  },
-  {
    "src": "yt-official",
    "title": "第49回 FFXIVコミュニティ放送",
    "link": "https://www.youtube.com/watch?v=b9i_oiiTKaw",
@@ -263,6 +263,20 @@
    "link": "https://www.youtube.com/watch?v=CxufvYXzJi0",
    "date": 1796394241000,
    "img": "https://i4.ytimg.com/vi/CxufvYXzJi0/hqdefault.jpg"
+  },
+  {
+   "src": "hikasen",
+   "title": "もう良いこの際だからぶっちゃけて言うわ、結局お前らが欲してるゲームって何？",
+   "link": "https://ff14hikasensokuhou.com/e/30101",
+   "date": 1798725626000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251129115229e44s.png"
+  },
+  {
+   "src": "hikasen",
+   "title": "【FF14】近接が多ければ勝てるわけじゃない？オンサルの立ち回りを巡って意見が対立",
+   "link": "https://ff14hikasensokuhou.com/e/30100",
+   "date": 1798714847000,
+   "img": "https://blog-imgs-166.fc2.com/f/f/1/ff14hikasensokuhou/20251213072817d1d.png"
   },
   {
    "src": "hikasen",
@@ -459,20 +473,6 @@
    "link": "https://ff14hikasensokuhou.com/e/30073",
    "date": 1798250458000,
    "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016091119395267d.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】フリトラから製品版に移行したらマケボが便利すぎた！課金して初めて気付く快適さ",
-   "link": "https://ff14hikasensokuhou.com/e/30072",
-   "date": 1798239622000,
-   "img": "https://blog-imgs-94.fc2.com/f/f/1/ff14hikasensokuhou/2016090815344385b.jpg"
-  },
-  {
-   "src": "hikasen",
-   "title": "【FF14】FLはタンメレ編成と踊り子複数編成のどちらが強い？コントラを巡って意見が真っ二つ",
-   "link": "https://ff14hikasensokuhou.com/e/30070",
-   "date": 1798203636000,
-   "img": "https://blog-imgs-126.fc2.com/f/f/1/ff14hikasensokuhou/20190602142951315.jpg"
   },
   {
    "src": "yan",
